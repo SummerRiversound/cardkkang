@@ -1,70 +1,10 @@
 // 카드깡 시뮬레이터 site: the preview video and store shots first, then a pack to tear on the page.
 (function () {
-  const T = {
-    ko: {
-      name: "카드깡 시뮬레이터", pack: "팩", fiveCards: "카드 5장",
-      tearHint: "팩 윗부분을 손가락으로 쭉 그어서 뜯어 보세요", auto: "자동으로 뜯기", inside: "안에 카드가 들어 있어요",
-      flipHint: "카드를 한 장씩 눌러서 뒤집어 보세요", tiltHint: "희귀 카드는 기울이면 반짝여요",
-      got: "{n} 카드가 나왔어요!", again: "한 팩 더",
-      resultBody: "앱에서는 진짜 새 781종을 여덟 권역 팩으로 모아요. 내려받기는 무료예요.",
-      other: "새찍도감", otherWhat: "이 새들, 밖에서 진짜로 찍어 볼까요?", otherGo: "새찍도감 보러 가기 →",
-      wOdds: "팩 확률",
-      s1h: "진짜 새 781종이 카드가 됐어요", s1p: "참새부터 두루미까지, 실제로 사는 새들이에요.",
-      s2h: "여덟 권역, 여덟 가지 팩", s2p: "권역마다 사는 새와 풍경이 달라요. 팩 표지도 그 권역의 풍경이에요.",
-      s3h: "흔들고, 기울이고, 찢어서 여는 팩", s3p: "휴대폰을 흔들면 포일이 바스락거리고, 기울이면 팩이 따라 움직여요.",
-      s4h: "뽑은 새는 초원에서 살아요", s4p: "모은 새들이 초원을 걸어 다니고, 무리 지어 날아올라요.",
-      endBody: "내려받기는 무료예요. 매일 1팩, 오늘의 새와 함께 시작하세요.",
-      h1: "진짜 새 카드 팩 뜯기", when: "11월 20일 출시 · iPhone · 무료",
-      shotsH: "이런 게임이에요", shotsHint: "옆으로 넘겨 보세요 · 7장", tryHere: "여기서 한 팩 뜯어 보기",
-      privacy: "개인정보 처리방침", terms: "이용약관", support: "지원",
-      credits: "© 2026 SummerRiversound · 글꼴 갈무리(SIL OFL 1.1)",
-      share: "공유", shareText: "카드깡 시뮬레이터에서 {n} 카드를 뽑았어요!", friend: "친구가 뽑은 카드",
-      copied: "주소를 복사했어요", saved: "그림을 저장했어요",
-    },
-    en: {
-      name: "TCG Pack Simulator", pack: "Pack", fiveCards: "5 cards",
-      tearHint: "Swipe across the top of the pack to tear it open", auto: "Open for me", inside: "There are cards inside",
-      flipHint: "Tap each card to turn it over", tiltHint: "Tilt the rare card to make it shine",
-      got: "You pulled {n}!", again: "Another pack",
-      resultBody: "In the app you collect 781 real bird species from packs of eight realms. Free to download.",
-      other: "Feather Note", otherWhat: "Want to photograph these birds for real?", otherGo: "See Feather Note →",
-      wOdds: "Pack odds (Korean)",
-      s1h: "781 real birds became cards", s1p: "From sparrows to cranes, every one lives somewhere on Earth.",
-      s2h: "Eight realms, eight packs", s2p: "Each realm has its own birds and scenery, and its pack wears that landscape.",
-      s3h: "Shake it, tilt it, tear it", s3p: "Shake your phone and the foil crinkles. Tilt it and the pack moves with you.",
-      s4h: "Your birds live in the meadow", s4p: "The birds you collect walk the meadow and take off together as a flock.",
-      endBody: "Free to download. Start with a free pack every day and the bird of the day.",
-      h1: "Tear open packs of real bird cards", when: "Out Nov 20 · iPhone · Free",
-      shotsH: "What it's like", shotsHint: "Swipe sideways · 7 shots", tryHere: "Tear a pack right here",
-      privacy: "Privacy Policy", terms: "Terms of Use", support: "Support",
-      credits: "© 2026 SummerRiversound · Font: Galmuri (SIL OFL 1.1)",
-      share: "Share", shareText: "I pulled {n} in TCG Pack Simulator!", friend: "A friend pulled this",
-      copied: "Link copied", saved: "Picture saved",
-    },
-    ja: {
-      name: "神引きシミュレーター", pack: "パック", fiveCards: "カード5枚",
-      tearHint: "パックの上を指でなぞって開けてみよう", auto: "自動で開ける", inside: "カードが入っている",
-      flipHint: "カードを一枚ずつタップしてめくろう", tiltHint: "レアカードは傾けると輝く",
-      got: "{n}が出た！", again: "もう一パック",
-      resultBody: "アプリでは本物の鳥781種を8つの地域のパックで集める。ダウンロードは無料。",
-      other: "Feather Note", otherWhat: "この鳥たち、本物を撮ってみる？", otherGo: "Feather Noteを見る →",
-      wOdds: "パックの確率（韓国語）",
-      s1h: "本物の鳥781種がカードに", s1p: "スズメからタンチョウまで、実際に暮らす鳥たち。",
-      s2h: "8つの地域、8つのパック", s2p: "地域ごとに鳥も風景も違う。パックの表紙もその地域の風景。",
-      s3h: "振って、傾けて、破って開ける", s3p: "スマホを振ればホイルがカサカサ、傾ければパックがついてくる。",
-      s4h: "引いた鳥は草原で暮らす", s4p: "集めた鳥が草原を歩き、群れで飛び立つ。",
-      endBody: "ダウンロードは無料。毎日1パックと「今日の鳥」から始めよう。",
-      h1: "本物の鳥カードのパックを開けよう", when: "11月20日リリース · iPhone · 無料",
-      shotsH: "こんなゲームです", shotsHint: "横にスワイプ · 7枚", tryHere: "ここで1パック開けてみる",
-      privacy: "プライバシーポリシー", terms: "利用規約", support: "サポート",
-      credits: "© 2026 SummerRiversound · フォント Galmuri（SIL OFL 1.1）",
-      share: "シェア", shareText: "神引きシミュレーターで{n}が出た！", friend: "友だちが引いたカード",
-      copied: "リンクをコピーした", saved: "画像を保存した",
-    },
-  };
-  const t = k => Site.t(T, k);
+  // the words live in text.json, which tools/site/build.py also writes into the static pages
   const D = window.DATA;
-  const realmId = Site.lang === "en" ? "north-america" : "east-asia";
+  const T = D.text;
+  const t = k => Site.t(T, k);
+  const realmId = D.realmFor[Site.lang];
   const realm = D.realms[realmId];
   const realmName = id => D.realms[id].name[Site.lang];
 
@@ -79,11 +19,13 @@
   document.querySelectorAll(".scape").forEach(n => { n.style.backgroundImage = `url(${realm.cover})`; });
   const art = document.querySelector(".scape .title"); art.src = `img/title-${Site.lang}.png`; art.alt = t("name");
   const clip = document.querySelector(".clip video");
-  clip.poster = `media/preview-${Site.lang}.jpg`; clip.src = `media/preview-${Site.lang}.mp4`; clip.setAttribute("aria-label", t("name"));
+  // the language pages already carry this video: setting its src again would start the load over
+  if (clip.getAttribute("src") !== `media/preview-${Site.lang}.mp4`) { clip.poster = `media/preview-${Site.lang}.jpg`; clip.src = `media/preview-${Site.lang}.mp4`; }
+  clip.setAttribute("aria-label", t("videoLabel"));
   // it plays by itself without sound; where it may not (Reduce Motion, Low Power Mode) it shows its controls
   if (Site.motion) clip.play().catch(() => { clip.controls = true; }); else clip.controls = true;
   document.querySelector(".strip").innerHTML = [1, 2, 3, 4, 5, 6, 7].map(n =>
-    `<img loading="lazy" width="232" height="504" src="media/shot-${Site.lang}-${n}.jpg" alt="${t("shotsH")} ${n}/7">`).join("");
+    `<img loading="lazy" width="232" height="504" src="media/shot-${Site.lang}-${n}.jpg" alt="${t("shot" + n)}">`).join("");
 
   // tear a pack
   const s = document.getElementById("stage");

@@ -1,3 +1,8 @@
+---
+title: "지원 · Bird TCG Pack Simulator Support"
+description: "카드깡 시뮬레이터 문의와 도움말. Contact and help for Bird TCG Pack Simulator."
+lang: ko
+---
 # 카드깡 시뮬레이터 지원 / TCG Pack Simulator Support / 神引きシミュレーター サポート
 
 ## 한국어

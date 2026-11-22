@@ -4,30 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="../">
-<title>TCG Pack Simulator — tear open packs of real bird cards</title>
-<meta name="description" content="Tear open card packs of 781 real bird species and watch your birds fly over an HD-2D meadow. A game for iPhone and iPad. Open a pack right here.">
+<title>Bird TCG Pack Simulator — tear open packs of real bird cards</title>
+<meta name="description" content="Bird TCG Pack Simulator: tear open card packs of 781 real bird species and watch your birds fly over an HD-2D meadow. A game for iPhone and iPad. Open a pack right here.">
 <link rel="canonical" href="https://summerriversound.github.io/cardkkang/en/">
 <link rel="alternate" hreflang="ko" href="https://summerriversound.github.io/cardkkang/ko/">
 <link rel="alternate" hreflang="en" href="https://summerriversound.github.io/cardkkang/en/">
 <link rel="alternate" hreflang="ja" href="https://summerriversound.github.io/cardkkang/ja/">
 <link rel="alternate" hreflang="x-default" href="https://summerriversound.github.io/cardkkang/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Bird TCG Pack Simulator">
 <meta property="og:url" content="https://summerriversound.github.io/cardkkang/en/">
-<meta property="og:title" content="TCG Pack Simulator">
+<meta property="og:title" content="Bird TCG Pack Simulator">
 <meta property="og:description" content="Card packs with real birds inside. Tear one open on the site.">
 <meta property="og:image" content="https://summerriversound.github.io/cardkkang/img/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TCG Pack Simulator">
+<meta property="og:image:alt" content="The TCG Pack Simulator title art beside two pixel-art bird cards">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bird TCG Pack Simulator">
+<meta name="twitter:description" content="Card packs with real birds inside. Tear one open on the site.">
 <meta name="twitter:image" content="https://summerriversound.github.io/cardkkang/img/og-en.png">
+<meta name="twitter:image:alt" content="The TCG Pack Simulator title art beside two pixel-art bird cards">
 <meta name="apple-itunes-app" content="app-id=6822955757, app-argument=https://summerriversound.github.io/cardkkang/en/">
+<link rel="preload" as="image" href="img/north-america.jpg" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://summerriversound.github.io/cardkkang/#app","name":"Bird TCG Pack Simulator","alternateName":["카드깡 시뮬레이터","神引きシミュレーター","TCG Pack Simulator"],"description":"Tear open card packs of 781 real bird species and watch your birds fly over an HD-2D meadow, on iPhone and iPad. Free to download, with an optional Unlimited Pass to buy. Contains paid random items.","applicationCategory":"GameApplication","operatingSystem":"iOS 17.0+","image":"https://summerriversound.github.io/cardkkang/img/icon.png","screenshot":["https://summerriversound.github.io/cardkkang/media/shot-en-1.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-2.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-3.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-4.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-5.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-6.jpg","https://summerriversound.github.io/cardkkang/media/shot-en-7.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.apple.com/app/id6822955757"},"publisher":{"@type":"Organization","name":"SummerRiversound"},"installUrl":"https://apps.apple.com/app/id6822955757"},{"@type":"WebSite","@id":"https://summerriversound.github.io/cardkkang/#site","url":"https://summerriversound.github.io/cardkkang/","name":"Bird TCG Pack Simulator","inLanguage":["ko","en","ja"],"publisher":{"@type":"Organization","name":"SummerRiversound"}},{"@type":"WebPage","@id":"https://summerriversound.github.io/cardkkang/en/#page","url":"https://summerriversound.github.io/cardkkang/en/","name":"Bird TCG Pack Simulator — tear open packs of real bird cards","description":"Bird TCG Pack Simulator: tear open card packs of 781 real bird species and watch your birds fly over an HD-2D meadow. A game for iPhone and iPad. Open a pack right here.","inLanguage":"en","isPartOf":{"@id":"https://summerriversound.github.io/cardkkang/#site"},"about":{"@id":"https://summerriversound.github.io/cardkkang/#app"},"video":{"@type":"VideoObject","name":"Bird TCG Pack Simulator preview","description":"Game preview: a pack torn open by hand, a rare card, and the bird flying off to the meadow","thumbnailUrl":"https://summerriversound.github.io/cardkkang/media/preview-en.jpg","contentUrl":"https://summerriversound.github.io/cardkkang/media/preview-en.mp4","uploadDate":"2026-11-16T09:28:17+09:00"}}]}</script>
 <meta name="theme-color" content="#fcf8ee">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
 <link rel="stylesheet" href="site.css">
 <style>
 /* one column, the same on a phone and a wide screen: the preview video first, then the store shots */
@@ -69,6 +77,13 @@ body { background: var(--cream); }
 .try .stage .title { width: min(46%, 200px); }
 .try .pack { max-width: 260px; }
 .foot .in { max-width: 520px; }
+/* the facts a search answer quotes, kept small under the page */
+.facts { padding: 24px 20px 28px; }
+.facts h2 { font-size: 16px; margin-bottom: 12px; }
+.facts dl { margin: 0; display: grid; gap: 10px; font-size: 13px; line-height: 1.6; }
+.facts dl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; color: var(--muted); }
 
 .stage .cover { position: absolute; inset: 0; background: center/cover no-repeat; }
 .stage .cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(26,28,23,.15), rgba(26,28,23,0) 30%, rgba(26,28,23,.55)); }
@@ -100,83 +115,97 @@ body { background: var(--cream); }
 </head>
 <body>
 <header class="bar">
-  <a class="me" href="#top"><img class="pix" src="img/icon.png" alt=""><span data-t="name"></span></a>
+  <a class="me" href="en/#top"><img class="pix" src="img/icon.png" alt=""><span data-t="name">TCG Pack Simulator</span></a>
   <span class="gap"></span>
-  <div class="langs" role="group" aria-label="Language"></div>
-  <div class="stores" data-stores="bar"></div>
+  <div class="langs" role="group" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">KO</a><a href="en/" hreflang="en" lang="en" aria-current="true">EN</a><a href="ja/" hreflang="ja" lang="ja">JA</a></div>
+  <div class="stores" data-stores="bar"><a class="btn small" href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">Download now</a></div>
 </header>
 
 <main class="col" id="top">
-  <section class="scape top"><img class="title pix" alt=""></section>
+  <section class="scape top" style="background-image:url(img/north-america.jpg)"><img class="title pix" src="img/title-en.png" alt="TCG Pack Simulator"></section>
 
   <section class="lead">
-    <div class="clip"><video muted loop playsinline preload="metadata"></video></div>
-    <h1 data-t="h1"></h1>
-    <p class="soft" data-t="resultBody"></p>
-    <div class="stores big" data-stores="top"></div>
-    <p class="note" data-t="when"></p>
+    <div class="clip"><video muted loop playsinline preload="metadata" poster="media/preview-en.jpg" src="media/preview-en.mp4" aria-label="Game preview: a pack torn open by hand, a rare card, and the bird flying off to the meadow"></video></div>
+    <h1 data-t="h1">Tear open packs of real bird cards</h1>
+    <p class="soft" data-t="resultBody">In the app you collect 781 real bird species from packs of eight realms. Free to download.</p>
+    <div class="stores big" data-stores="top"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">Download now</a></div>
+    <p class="note" data-t="when">iPhone · iPad · Free</p>
+    <p class="note"><span data-t="paid">The Unlimited Pass is optional. Contains paid random items</span> · <a href="odds/" data-t="wOdds">Pack odds (Korean)</a></p>
   </section>
 
   <section class="shots">
-    <h2 data-t="shotsH"></h2>
-    <div class="strip" tabindex="0" role="group" data-t-label="shotsH"></div>
-    <p class="note" data-t="shotsHint"></p>
+    <h2 data-t="shotsH">What it's like</h2>
+    <div class="strip" tabindex="0" role="group" data-t-label="shotsH" aria-label="What it's like"><img loading="lazy" width="232" height="504" src="media/shot-en-1.jpg" alt="An autumn evening in the East Asia meadow: pixel-art waterfalls, a pavilion and a birdhouse"><img loading="lazy" width="232" height="504" src="media/shot-en-2.jpg" alt="A bird card fresh from a pack, with its dex number, name and scientific name"><img loading="lazy" width="232" height="504" src="media/shot-en-3.jpg" alt="Tearing open an East Asia dex pack by hand"><img loading="lazy" width="232" height="504" src="media/shot-en-4.jpg" alt="Collected birds wandering by the water in the meadow"><img loading="lazy" width="232" height="504" src="media/shot-en-5.jpg" alt="The dex filling up with your birds, each with its number and count"><img loading="lazy" width="232" height="504" src="media/shot-en-6.jpg" alt="Bird Drop, the minigame where you drop birds and merge them"><img loading="lazy" width="232" height="504" src="media/shot-en-7.jpg" alt="Home screen widgets: the bird of the day over the meadow, packs waiting and today's tasks"></div>
+    <p class="note" data-t="shotsHint">Swipe sideways · 7 shots</p>
   </section>
 
   <section class="rows">
-    <div><span class="n">1</span><div><h3 data-t="s1h"></h3><p data-t="s1p"></p></div></div>
-    <div><span class="n">2</span><div><h3 data-t="s2h"></h3><p data-t="s2p"></p></div></div>
-    <div><span class="n">3</span><div><h3 data-t="s3h"></h3><p data-t="s3p"></p></div></div>
-    <div><span class="n">4</span><div><h3 data-t="s4h"></h3><p data-t="s4p"></p></div></div>
+    <div><span class="n">1</span><div><h3 data-t="s1h">781 real birds became cards</h3><p data-t="s1p">From sparrows to cranes, every one lives somewhere on Earth.</p></div></div>
+    <div><span class="n">2</span><div><h3 data-t="s2h">Eight realms, eight packs</h3><p data-t="s2p">Each realm has its own birds and scenery, and its pack wears that landscape.</p></div></div>
+    <div><span class="n">3</span><div><h3 data-t="s3h">Shake it, tilt it, tear it</h3><p data-t="s3p">Shake your phone and the foil crinkles. Tilt it and the pack moves with you.</p></div></div>
+    <div><span class="n">4</span><div><h3 data-t="s4h">Your birds live in the meadow</h3><p data-t="s4p">The birds you collect walk the meadow and take off together as a flock.</p></div></div>
   </section>
 
   <section class="go">
-    <a class="jump" href="#tear"><span><b data-t="tryHere"></b><span data-t="tearHint"></span></span>
+    <a class="jump" href="en/#tear"><span><b data-t="tryHere">Tear a pack right here</b><span data-t="tearHint">Swipe across the top of the pack to tear it open</span></span>
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a>
   </section>
 
   <section class="try" id="tear">
+    <noscript><p class="note" data-t="noscript" style="padding:12px 20px">Turn on JavaScript to tear a pack on this page.</p></noscript>
     <div class="stage" id="stage">
-      <div class="cover"></div>
-      <img class="title" alt="">
+      <div class="cover" style="background-image:url(img/north-america.jpg)"></div>
+      <img class="title" src="img/title-en.png" alt="TCG Pack Simulator">
       <div class="pack">
-        <div class="body"><div class="win label"><div class="band"><span class="realm"></span><span data-t="pack"></span></div><div class="pic"></div><div class="cap" data-t="fiveCards"></div></div></div>
+        <div class="body"><div class="win label"><div class="band"><span class="realm">North America</span><span data-t="pack">Pack</span></div><div class="pic" style="background-image:url(img/north-america.jpg)"></div><div class="cap" data-t="fiveCards">5 cards</div></div></div>
         <div class="flap"></div><div class="tear"></div>
       </div>
       <div class="row" hidden></div>
       <div class="showcase" hidden></div>
-      <p class="hint" style="bottom:72px" data-t="tearHint"></p>
-      <button class="btn ghost small auto" type="button" data-t="auto"></button>
+      <p class="hint" style="bottom:72px" data-t="tearHint">Swipe across the top of the pack to tear it open</p>
+      <button class="btn ghost small auto" type="button" data-t="auto">Open for me</button>
       <div class="toast" role="status"></div>
       <div class="win result">
-        <div class="band"><span class="got"></span><button class="btn ghost small again" type="button" data-t="again" style="min-height:28px;padding:0 8px"></button></div>
-        <div class="acts"><button class="btn gold share" type="button"><img class="ic" src="img/share.png" alt=""><span data-t="share"></span></button></div>
-        <p class="lead-in" data-t="resultBody" style="font-size:14px"></p>
-        <div class="stores" data-stores="hero"></div>
-        <a class="bridge" data-other><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat"></span><br><b data-t="otherGo"></b></span></a>
+        <div class="band"><span class="got"></span><button class="btn ghost small again" type="button" data-t="again" style="min-height:28px;padding:0 8px">Another pack</button></div>
+        <div class="acts"><button class="btn gold share" type="button"><img class="ic" src="img/share.png" alt=""><span data-t="share">Share</span></button></div>
+        <p class="lead-in" data-t="resultBody" style="font-size:14px">In the app you collect 781 real bird species from packs of eight realms. Free to download.</p>
+        <div class="stores" data-stores="hero"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">Download now</a></div>
+        <a class="bridge" data-other href="https://summerriversound.github.io/feather-note/en/"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat">Want to photograph these birds for real?</span><br><b data-t="otherGo">See Feather Note →</b></span></a>
       </div>
     </div>
   </section>
 
-  <section class="scape close">
+  <section class="scape close" style="background-image:url(img/north-america.jpg)">
     <div class="last">
-      <p data-t="endBody" style="line-height:1.65"></p>
-      <div class="stores big" data-stores="end" style="max-width:none"></div>
+      <p data-t="endBody" style="line-height:1.65">Free to download. Start with a free pack every day and the bird of the day.</p>
+      <div class="stores big" data-stores="end" style="max-width:none"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">Download now</a></div>
     </div>
+  </section>
+
+  <section class="facts">
+    <h2 data-t="factsH">At a glance</h2>
+    <dl>
+      <div><dt data-t="fGameT">What it is</dt><dd data-t="fGame">A game where you tear open packs of real bird cards by hand, fill the dex with the birds you pull and let them loose in a meadow.</dd></div>
+      <div><dt data-t="fPriceT">Price</dt><dd data-t="fPrice">Free to download. The Unlimited Pass is an optional purchase. Contains paid random items.</dd></div>
+      <div><dt data-t="fBirdsT">Birds</dt><dd data-t="fBirds">781 real bird species in 8 realms</dd></div>
+      <div><dt data-t="fDeviceT">Devices</dt><dd data-t="fDevice">iPhone and iPad · iOS 17 or later</dd></div>
+      <div><dt data-t="fOddsT">Odds</dt><dd><span data-t="fOdds">The odds of every pack are public.</span> <a href="odds/" data-t="wOdds">Pack odds (Korean)</a></dd></div>
+      <div><dt data-t="fAccountT">Account</dt><dd data-t="fAccount">No account needed. Game Center is optional.</dd></div>
+    </dl>
   </section>
 </main>
 
 <footer class="foot">
   <div class="in">
-    <a class="win other bridge" data-other style="border-top:2px solid var(--ink)"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat"></span><br><b data-t="otherGo"></b></span></a>
-    <nav><a href="odds/" data-t="wOdds"></a><a href="privacy.html" data-t="privacy"></a><a href="terms.html" data-t="terms"></a><a href="support.html" data-t="support"></a></nav>
-    <small data-t="credits"></small>
+    <a class="win other bridge" data-other href="https://summerriversound.github.io/feather-note/en/" style="border-top:2px solid var(--ink)"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat">Want to photograph these birds for real?</span><br><b data-t="otherGo">See Feather Note →</b></span></a>
+    <nav><a href="odds/" data-t="wOdds">Pack odds (Korean)</a><a href="privacy.html" data-t="privacy">Privacy Policy</a><a href="terms.html" data-t="terms">Terms of Use</a><a href="support.html" data-t="support">Support</a></nav>
+    <small data-t="credits">© 2026 SummerRiversound · Font: Galmuri (SIL OFL 1.1)</small>
   </div>
 </footer>
 
-<script src="links.js"></script>
-<script src="site.js"></script>
-<script src="data.js"></script>
-<script src="page.js"></script>
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+<script src="data.js" defer></script>
+<script src="page.js" defer></script>
 </body>
 </html>

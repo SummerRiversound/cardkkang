@@ -1,3 +1,8 @@
+---
+title: "개인정보 처리방침 · Bird TCG Pack Simulator Privacy Policy"
+description: "카드깡 시뮬레이터가 다루는 정보와 그 쓰임. What Bird TCG Pack Simulator collects and why."
+lang: ko
+---
 # 카드깡 시뮬레이터 개인정보 처리방침 / TCG Pack Simulator Privacy Policy / 神引きシミュレーター プライバシーポリシー
 
 ## 한국어

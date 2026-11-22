@@ -1,3 +1,8 @@
+---
+title: "이용약관 · Bird TCG Pack Simulator Terms of Use"
+description: "카드깡 시뮬레이터 이용약관. The terms of use of Bird TCG Pack Simulator."
+lang: ko
+---
 # 카드깡 시뮬레이터 이용약관 / TCG Pack Simulator Terms of Use / 神引きシミュレーター 利用規約
 
 ## 한국어

@@ -12,22 +12,30 @@
 <link rel="alternate" hreflang="ja" href="https://summerriversound.github.io/cardkkang/ja/">
 <link rel="alternate" hreflang="x-default" href="https://summerriversound.github.io/cardkkang/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="神引きシミュレーター">
 <meta property="og:url" content="https://summerriversound.github.io/cardkkang/ja/">
 <meta property="og:title" content="神引きシミュレーター">
 <meta property="og:description" content="本物の鳥が入ったカードパック。サイトで1パック開けてみよう。">
 <meta property="og:image" content="https://summerriversound.github.io/cardkkang/img/og-ja.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="神引きシミュレーター">
+<meta property="og:image:alt" content="神引きシミュレーターのタイトルロゴと、ドット絵の鳥カード2枚">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="神引きシミュレーター">
+<meta name="twitter:description" content="本物の鳥が入ったカードパック。サイトで1パック開けてみよう。">
 <meta name="twitter:image" content="https://summerriversound.github.io/cardkkang/img/og-ja.png">
+<meta name="twitter:image:alt" content="神引きシミュレーターのタイトルロゴと、ドット絵の鳥カード2枚">
 <meta name="apple-itunes-app" content="app-id=6822955757, app-argument=https://summerriversound.github.io/cardkkang/ja/">
+<link rel="preload" as="image" href="img/east-asia.jpg" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://summerriversound.github.io/cardkkang/#app","name":"神引きシミュレーター","alternateName":["카드깡 시뮬레이터","Bird TCG Pack Simulator","TCG Pack Simulator"],"description":"実在する781種の鳥のカードパックを指で破って開け、集めた鳥がHD-2Dの草原を飛び回るiPhone・iPadゲーム。ダウンロードは無料、無制限パスは任意で購入でき、有料のランダム型アイテムを含みます。","applicationCategory":"GameApplication","operatingSystem":"iOS 17.0+","image":"https://summerriversound.github.io/cardkkang/img/icon.png","screenshot":["https://summerriversound.github.io/cardkkang/media/shot-ja-1.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-2.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-3.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-4.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-5.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-6.jpg","https://summerriversound.github.io/cardkkang/media/shot-ja-7.jpg"],"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY","url":"https://apps.apple.com/app/id6822955757"},"publisher":{"@type":"Organization","name":"SummerRiversound"},"installUrl":"https://apps.apple.com/app/id6822955757"},{"@type":"WebSite","@id":"https://summerriversound.github.io/cardkkang/#site","url":"https://summerriversound.github.io/cardkkang/","name":"神引きシミュレーター","inLanguage":["ko","en","ja"],"publisher":{"@type":"Organization","name":"SummerRiversound"}},{"@type":"WebPage","@id":"https://summerriversound.github.io/cardkkang/ja/#page","url":"https://summerriversound.github.io/cardkkang/ja/","name":"神引きシミュレーター — 本物の鳥カードのパックを開けよう","description":"実在する781種の鳥のカードパックを指で破って開け、集めた鳥がHD-2Dの草原を飛び回るiPhone・iPadゲーム。サイトで1パック開けてみよう。","inLanguage":"ja","isPartOf":{"@id":"https://summerriversound.github.io/cardkkang/#site"},"about":{"@id":"https://summerriversound.github.io/cardkkang/#app"},"video":{"@type":"VideoObject","name":"神引きシミュレーター プレビュー動画","description":"ゲームのプレビュー動画：パックを指で破って開け、レアカードが出て、引いた鳥が草原へ飛んでいく","thumbnailUrl":"https://summerriversound.github.io/cardkkang/media/preview-ja.jpg","contentUrl":"https://summerriversound.github.io/cardkkang/media/preview-ja.mp4","uploadDate":"2026-11-16T09:28:17+09:00"}}]}</script>
 <meta name="theme-color" content="#fcf8ee">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
 <link rel="stylesheet" href="site.css">
 <style>
 /* one column, the same on a phone and a wide screen: the preview video first, then the store shots */
@@ -69,6 +77,13 @@ body { background: var(--cream); }
 .try .stage .title { width: min(46%, 200px); }
 .try .pack { max-width: 260px; }
 .foot .in { max-width: 520px; }
+/* the facts a search answer quotes, kept small under the page */
+.facts { padding: 24px 20px 28px; }
+.facts h2 { font-size: 16px; margin-bottom: 12px; }
+.facts dl { margin: 0; display: grid; gap: 10px; font-size: 13px; line-height: 1.6; }
+.facts dl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; color: var(--muted); }
 
 .stage .cover { position: absolute; inset: 0; background: center/cover no-repeat; }
 .stage .cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(26,28,23,.15), rgba(26,28,23,0) 30%, rgba(26,28,23,.55)); }
@@ -100,83 +115,97 @@ body { background: var(--cream); }
 </head>
 <body>
 <header class="bar">
-  <a class="me" href="#top"><img class="pix" src="img/icon.png" alt=""><span data-t="name"></span></a>
+  <a class="me" href="ja/#top"><img class="pix" src="img/icon.png" alt=""><span data-t="name">神引きシミュレーター</span></a>
   <span class="gap"></span>
-  <div class="langs" role="group" aria-label="Language"></div>
-  <div class="stores" data-stores="bar"></div>
+  <div class="langs" role="group" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">KO</a><a href="en/" hreflang="en" lang="en">EN</a><a href="ja/" hreflang="ja" lang="ja" aria-current="true">JA</a></div>
+  <div class="stores" data-stores="bar"><a class="btn small" href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">今すぐダウンロード</a></div>
 </header>
 
 <main class="col" id="top">
-  <section class="scape top"><img class="title pix" alt=""></section>
+  <section class="scape top" style="background-image:url(img/east-asia.jpg)"><img class="title pix" src="img/title-ja.png" alt="神引きシミュレーター"></section>
 
   <section class="lead">
-    <div class="clip"><video muted loop playsinline preload="metadata"></video></div>
-    <h1 data-t="h1"></h1>
-    <p class="soft" data-t="resultBody"></p>
-    <div class="stores big" data-stores="top"></div>
-    <p class="note" data-t="when"></p>
+    <div class="clip"><video muted loop playsinline preload="metadata" poster="media/preview-ja.jpg" src="media/preview-ja.mp4" aria-label="ゲームのプレビュー動画：パックを指で破って開け、レアカードが出て、引いた鳥が草原へ飛んでいく"></video></div>
+    <h1 data-t="h1">本物の鳥カードのパックを開けよう</h1>
+    <p class="soft" data-t="resultBody">アプリでは本物の鳥781種を8つの地域のパックで集める。ダウンロードは無料。</p>
+    <div class="stores big" data-stores="top"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">今すぐダウンロード</a></div>
+    <p class="note" data-t="when">iPhone · iPad · 無料</p>
+    <p class="note"><span data-t="paid">無制限パスは任意の購入。有料のランダム型アイテムを含みます</span> · <a href="odds/" data-t="wOdds">パックの確率（韓国語）</a></p>
   </section>
 
   <section class="shots">
-    <h2 data-t="shotsH"></h2>
-    <div class="strip" tabindex="0" role="group" data-t-label="shotsH"></div>
-    <p class="note" data-t="shotsHint"></p>
+    <h2 data-t="shotsH">こんなゲームです</h2>
+    <div class="strip" tabindex="0" role="group" data-t-label="shotsH" aria-label="こんなゲームです"><img loading="lazy" width="232" height="504" src="media/shot-ja-1.jpg" alt="秋の夕暮れの東アジアの草原：ドット絵の滝とあずまや、巣箱"><img loading="lazy" width="232" height="504" src="media/shot-ja-2.jpg" alt="パックから出た鳥のカード：図鑑番号、名前、学名"><img loading="lazy" width="232" height="504" src="media/shot-ja-3.jpg" alt="東アジアの図鑑パックを指で破って開ける"><img loading="lazy" width="232" height="504" src="media/shot-ja-4.jpg" alt="集めた鳥が草原の水辺を歩く"><img loading="lazy" width="232" height="504" src="media/shot-ja-5.jpg" alt="集めた鳥で埋まっていく図鑑：番号と枚数"><img loading="lazy" width="232" height="504" src="media/shot-ja-6.jpg" alt="鳥を落として合わせるミニゲーム「鳥おとし」"><img loading="lazy" width="232" height="504" src="media/shot-ja-7.jpg" alt="ホーム画面のウィジェット：草原の今日の鳥とパック数、今日やること"></div>
+    <p class="note" data-t="shotsHint">横にスワイプ · 7枚</p>
   </section>
 
   <section class="rows">
-    <div><span class="n">1</span><div><h3 data-t="s1h"></h3><p data-t="s1p"></p></div></div>
-    <div><span class="n">2</span><div><h3 data-t="s2h"></h3><p data-t="s2p"></p></div></div>
-    <div><span class="n">3</span><div><h3 data-t="s3h"></h3><p data-t="s3p"></p></div></div>
-    <div><span class="n">4</span><div><h3 data-t="s4h"></h3><p data-t="s4p"></p></div></div>
+    <div><span class="n">1</span><div><h3 data-t="s1h">本物の鳥781種がカードに</h3><p data-t="s1p">スズメからタンチョウまで、実際に暮らす鳥たち。</p></div></div>
+    <div><span class="n">2</span><div><h3 data-t="s2h">8つの地域、8つのパック</h3><p data-t="s2p">地域ごとに鳥も風景も違う。パックの表紙もその地域の風景。</p></div></div>
+    <div><span class="n">3</span><div><h3 data-t="s3h">振って、傾けて、破って開ける</h3><p data-t="s3p">スマホを振ればホイルがカサカサ、傾ければパックがついてくる。</p></div></div>
+    <div><span class="n">4</span><div><h3 data-t="s4h">引いた鳥は草原で暮らす</h3><p data-t="s4p">集めた鳥が草原を歩き、群れで飛び立つ。</p></div></div>
   </section>
 
   <section class="go">
-    <a class="jump" href="#tear"><span><b data-t="tryHere"></b><span data-t="tearHint"></span></span>
+    <a class="jump" href="ja/#tear"><span><b data-t="tryHere">ここで1パック開けてみる</b><span data-t="tearHint">パックの上を指でなぞって開けてみよう</span></span>
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a>
   </section>
 
   <section class="try" id="tear">
+    <noscript><p class="note" data-t="noscript" style="padding:12px 20px">パックを開ける体験はJavaScriptをオンにすると動く。</p></noscript>
     <div class="stage" id="stage">
-      <div class="cover"></div>
-      <img class="title" alt="">
+      <div class="cover" style="background-image:url(img/east-asia.jpg)"></div>
+      <img class="title" src="img/title-ja.png" alt="神引きシミュレーター">
       <div class="pack">
-        <div class="body"><div class="win label"><div class="band"><span class="realm"></span><span data-t="pack"></span></div><div class="pic"></div><div class="cap" data-t="fiveCards"></div></div></div>
+        <div class="body"><div class="win label"><div class="band"><span class="realm">東アジア</span><span data-t="pack">パック</span></div><div class="pic" style="background-image:url(img/east-asia.jpg)"></div><div class="cap" data-t="fiveCards">カード5枚</div></div></div>
         <div class="flap"></div><div class="tear"></div>
       </div>
       <div class="row" hidden></div>
       <div class="showcase" hidden></div>
-      <p class="hint" style="bottom:72px" data-t="tearHint"></p>
-      <button class="btn ghost small auto" type="button" data-t="auto"></button>
+      <p class="hint" style="bottom:72px" data-t="tearHint">パックの上を指でなぞって開けてみよう</p>
+      <button class="btn ghost small auto" type="button" data-t="auto">自動で開ける</button>
       <div class="toast" role="status"></div>
       <div class="win result">
-        <div class="band"><span class="got"></span><button class="btn ghost small again" type="button" data-t="again" style="min-height:28px;padding:0 8px"></button></div>
-        <div class="acts"><button class="btn gold share" type="button"><img class="ic" src="img/share.png" alt=""><span data-t="share"></span></button></div>
-        <p class="lead-in" data-t="resultBody" style="font-size:14px"></p>
-        <div class="stores" data-stores="hero"></div>
-        <a class="bridge" data-other><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat"></span><br><b data-t="otherGo"></b></span></a>
+        <div class="band"><span class="got"></span><button class="btn ghost small again" type="button" data-t="again" style="min-height:28px;padding:0 8px">もう一パック</button></div>
+        <div class="acts"><button class="btn gold share" type="button"><img class="ic" src="img/share.png" alt=""><span data-t="share">シェア</span></button></div>
+        <p class="lead-in" data-t="resultBody" style="font-size:14px">アプリでは本物の鳥781種を8つの地域のパックで集める。ダウンロードは無料。</p>
+        <div class="stores" data-stores="hero"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">今すぐダウンロード</a></div>
+        <a class="bridge" data-other href="https://summerriversound.github.io/feather-note/ja/"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat">この鳥たち、本物を撮ってみる？</span><br><b data-t="otherGo">Feather Noteを見る →</b></span></a>
       </div>
     </div>
   </section>
 
-  <section class="scape close">
+  <section class="scape close" style="background-image:url(img/east-asia.jpg)">
     <div class="last">
-      <p data-t="endBody" style="line-height:1.65"></p>
-      <div class="stores big" data-stores="end" style="max-width:none"></div>
+      <p data-t="endBody" style="line-height:1.65">ダウンロードは無料。毎日1パックと「今日の鳥」から始めよう。</p>
+      <div class="stores big" data-stores="end" style="max-width:none"><a class="btn " href="https://apps.apple.com/app/id6822955757?ppid=6511ae59-331c-4852-8b63-a9a481f7bfc4" rel="noopener">今すぐダウンロード</a></div>
     </div>
+  </section>
+
+  <section class="facts">
+    <h2 data-t="factsH">ひと目でわかる</h2>
+    <dl>
+      <div><dt data-t="fGameT">ゲーム</dt><dd data-t="fGame">本物の鳥のカードパックを指で破って開け、引いた鳥で図鑑を埋めて草原に放すゲーム。</dd></div>
+      <div><dt data-t="fPriceT">価格</dt><dd data-t="fPrice">ダウンロードは無料。無制限パスは任意の購入です。有料のランダム型アイテムを含みます。</dd></div>
+      <div><dt data-t="fBirdsT">鳥と地域</dt><dd data-t="fBirds">本物の鳥781種、8つの地域</dd></div>
+      <div><dt data-t="fDeviceT">対応機種</dt><dd data-t="fDevice">iPhone・iPad · iOS 17以降</dd></div>
+      <div><dt data-t="fOddsT">確率</dt><dd><span data-t="fOdds">すべてのパックの確率を公開しています。</span> <a href="odds/" data-t="wOdds">パックの確率（韓国語）</a></dd></div>
+      <div><dt data-t="fAccountT">アカウント</dt><dd data-t="fAccount">アカウント登録は不要。Game Centerは使いたいときだけ。</dd></div>
+    </dl>
   </section>
 </main>
 
 <footer class="foot">
   <div class="in">
-    <a class="win other bridge" data-other style="border-top:2px solid var(--ink)"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat"></span><br><b data-t="otherGo"></b></span></a>
-    <nav><a href="odds/" data-t="wOdds"></a><a href="privacy.html" data-t="privacy"></a><a href="terms.html" data-t="terms"></a><a href="support.html" data-t="support"></a></nav>
-    <small data-t="credits"></small>
+    <a class="win other bridge" data-other href="https://summerriversound.github.io/feather-note/ja/" style="border-top:2px solid var(--ink)"><img class="pix" src="img/other.png" alt=""><span><span data-t="otherWhat">この鳥たち、本物を撮ってみる？</span><br><b data-t="otherGo">Feather Noteを見る →</b></span></a>
+    <nav><a href="odds/" data-t="wOdds">パックの確率（韓国語）</a><a href="privacy.html" data-t="privacy">プライバシーポリシー</a><a href="terms.html" data-t="terms">利用規約</a><a href="support.html" data-t="support">サポート</a></nav>
+    <small data-t="credits">© 2026 SummerRiversound · フォント Galmuri（SIL OFL 1.1）</small>
   </div>
 </footer>
 
-<script src="links.js"></script>
-<script src="site.js"></script>
-<script src="data.js"></script>
-<script src="page.js"></script>
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+<script src="data.js" defer></script>
+<script src="page.js" defer></script>
 </body>
 </html>
