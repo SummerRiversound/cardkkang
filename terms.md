@@ -7,7 +7,7 @@ lang: ko
 
 ## 한국어
 
-시행일: 2026-10-19
+시행일: 2026-11-29
 
 이 약관은 카드깡 시뮬레이터(이하 '게임')를 쓰는 조건입니다. 게임을 내려받거나 쓰면 이 약관에 동의한 것으로 봅니다. 게임은 실제 새가 그려진 수집 카드 팩을 여는 게임이며, 신용카드나 현금과는 관계가 없습니다.
 
@@ -21,15 +21,15 @@ lang: ko
 
 ### 무제한 이용권
 
-무제한 이용권은 실제 돈을 내고 사는 상품입니다. 한 번 사면 모든 권역의 팩을 1개 또는 3개씩 제한 없이 열 수 있고, 따로 기간이 없어 게임이 제공되는 동안 계속 쓸 수 있습니다. 가격은 결제 전에 상점과 App Store 결제 화면에 표시되며(대한민국에서는 6,600원, 부가세 포함), 다른 나라에서는 Apple이 정한 그 나라의 가격입니다. 결제는 App Store에서 Apple이 처리하며 Apple의 약관을 따릅니다. 이용권은 산 Apple 계정에 묶이며, 같은 계정으로 로그인한 기기에서 상점의 '구매 복원'을 누르면 다시 받을 수 있습니다.
+무제한 이용권은 실제 돈을 내고 사는 상품입니다. 한 번 사면 모든 권역의 팩을 1개 또는 3개씩 제한 없이 열 수 있고, 따로 기간이 없어 게임이 제공되는 동안 계속 쓸 수 있습니다. 가격은 결제 전에 상점과 결제 화면(iPhone에서는 App Store, Android에서는 Google Play)에 표시되며(대한민국에서는 6,600원, 부가세 포함), 다른 나라에서는 iPhone에서는 Apple이, Android에서는 Google Play가 보여 주는 그 나라의 가격입니다. iPhone에서는 결제를 App Store에서 Apple이 처리하며 Apple의 약관을 따릅니다. 이용권은 산 Apple 계정에 묶이며, 같은 계정으로 로그인한 기기에서 상점의 '구매 복원'을 누르면 다시 받을 수 있습니다. Android에서는 결제를 Google Play에서 Google이 처리하며 Google Play의 약관을 따릅니다. 이용권은 산 Google 계정에 묶이며, 같은 계정으로 Google Play에 로그인한 기기에서 상점의 '구매 복원'을 누르면 다시 받을 수 있습니다. iPhone에서 산 이용권과 Android에서 산 이용권은 서로 옮겨지지 않습니다.
 
 ### 구매 취소(청약철회)와 환불
 
-결제와 환불은 Apple이 처리하므로 개발자는 결제를 직접 취소하거나 환불할 수 없습니다. 구매를 취소하거나 환불을 받으려면 Apple의 '문제 신고' 페이지(<https://reportaproblem.apple.com>)에서 요청하면 되며, Apple이 정한 절차와 기준에 따라 처리됩니다. 무제한 이용권은 결제 즉시 적용되는 디지털 콘텐츠라, 전자상거래법 제17조 제2항에 따라 쓰기 시작한 뒤에는 개발자에 대한 청약철회가 제한될 수 있습니다. 이 경우에도 Apple의 환불 절차는 그대로 이용할 수 있습니다. 환불되면 무제한 이용권은 게임에서 꺼집니다. 도움이 필요하면 아래 문의 주소로 연락해 주세요.
+결제와 환불은 iPhone에서는 Apple이, Android에서는 Google이 처리합니다. iPhone에서는 개발자가 결제를 직접 취소하거나 환불할 수 없으며, 구매를 취소하거나 환불을 받으려면 Apple의 '문제 신고' 페이지(<https://reportaproblem.apple.com>)에서 요청하면 되고, Apple이 정한 절차와 기준에 따라 처리됩니다. Android에서는 Google Play 도움말의 환불 요청 방법(<https://support.google.com/googleplay/answer/2479637>)으로 요청하면 되며, Google이 정한 절차와 기준에 따라 처리됩니다. 무제한 이용권은 결제 즉시 적용되는 디지털 콘텐츠라, 전자상거래법 제17조 제2항에 따라 쓰기 시작한 뒤에는 개발자에 대한 청약철회가 제한될 수 있습니다. 이 경우에도 Apple과 Google의 환불 절차는 그대로 이용할 수 있습니다. iPhone에서는 환불되면 무제한 이용권이 게임에서 꺼집니다. 도움이 필요하면 아래 문의 주소로 연락해 주세요.
 
 ### 미성년자의 구매
 
-미성년자가 법정대리인(부모 등)의 동의 없이 결제했다면, 미성년자 본인이나 법정대리인이 그 구매를 취소할 수 있습니다. 위의 Apple '문제 신고' 페이지로 요청하거나 문의 주소로 연락해 주세요. 가족 공유의 '구입 요청'을 켜 두면 보호자가 승인해야 결제됩니다.
+미성년자가 법정대리인(부모 등)의 동의 없이 결제했다면, 미성년자 본인이나 법정대리인이 그 구매를 취소할 수 있습니다. iPhone에서는 위의 Apple '문제 신고' 페이지로, Android에서는 위의 Google Play 환불 요청으로 요청하거나, 문의 주소로 연락해 주세요. iPhone에서는 가족 공유의 '구입 요청'을, Android에서는 Google Play 가족 그룹의 구매 승인을 켜 두면 보호자가 승인해야 결제됩니다.
 
 ### 광고
 
@@ -37,7 +37,7 @@ lang: ko
 
 ### 게임 기록
 
-게임 기록은 기기에 저장되고, iCloud를 쓰면 본인의 iCloud에 백업됩니다. 백업이 없는 상태에서 앱을 지우거나 기기를 잃어버리면 기록을 되살릴 수 없으며, 개발자도 복구할 수 없습니다. 무제한 이용권은 백업과 상관없이 '구매 복원'으로 되찾습니다.
+게임 기록은 기기에 저장되고, iPhone에서는 iCloud를 쓰면 본인의 iCloud에, Android에서는 Google 계정 백업이 켜져 있으면 본인의 Google 계정에 백업됩니다. 백업이 없는 상태에서 앱을 지우거나 기기를 잃어버리면 기록을 되살릴 수 없으며, 개발자도 복구할 수 없습니다. 무제한 이용권은 백업과 상관없이 '구매 복원'으로 되찾습니다.
 
 ### 게임 제공
 
@@ -61,7 +61,7 @@ summer.riversound@gmail.com
 
 ## English
 
-Effective: 2026-10-19
+Effective: 2026-11-29
 
 These terms are the conditions for using TCG Pack Simulator (the "game"). By downloading or using the game, you agree to them. The game is about opening packs of collectible cards showing real birds; it has nothing to do with credit cards or cash.
 
@@ -75,15 +75,15 @@ The cards in a pack are drawn at random. The odds of every pack are shown in the
 
 ### The Unlimited Pass
 
-The Unlimited Pass is bought with real money. Once bought, it lets you open packs of every region 1 or 3 at a time without limit, and it has no expiry: it lasts as long as the game is provided. The price is shown in the shop and on the App Store payment sheet before you pay (₩6,600 in South Korea, tax included); elsewhere it is the local price Apple sets. Apple handles payment on the App Store under Apple's terms. The pass belongs to the Apple Account that bought it: on any device signed in to that account, tap Restore Purchases in the shop to get it back.
+The Unlimited Pass is bought with real money. Once bought, it lets you open packs of every region 1 or 3 at a time without limit, and it has no expiry: it lasts as long as the game is provided. The price is shown in the shop and on the payment sheet (the App Store on iPhone, Google Play on Android) before you pay (₩6,600 in South Korea, tax included); elsewhere it is the local price Apple (iPhone) or Google Play (Android) shows. On iPhone, Apple handles payment on the App Store under Apple's terms. The pass belongs to the Apple Account that bought it: on any device signed in to that account, tap Restore Purchases in the shop to get it back. On Android, Google handles payment on Google Play under Google Play's terms. The pass belongs to the Google Account that bought it: on any device signed in to Google Play with that account, tap Restore Purchases in the shop to get it back. A pass bought on iPhone and a pass bought on Android do not carry over to each other.
 
 ### Cancellations and refunds
 
-Apple handles payment and refunds, so the developer cannot cancel or refund a payment directly. To cancel a purchase or ask for a refund, use Apple's Report a Problem page (<https://reportaproblem.apple.com>); Apple decides under its own process and rules. If you get a refund, the Unlimited Pass turns off in the game. Email the address below if you need help.
+Apple handles payment and refunds on iPhone, and Google on Android. On iPhone the developer cannot cancel or refund a payment directly: to cancel a purchase or ask for a refund, use Apple's Report a Problem page (<https://reportaproblem.apple.com>); Apple decides under its own process and rules. On Android, ask for a refund as Google Play's help explains (<https://support.google.com/googleplay/answer/2479637>); Google decides under its own process and rules. On iPhone, if you get a refund, the Unlimited Pass turns off in the game. Email the address below if you need help.
 
 ### Purchases by minors
 
-If a minor paid without a parent's or guardian's consent, the minor or the parent or guardian can ask to cancel the purchase through Apple's Report a Problem page above, or by emailing the developer. With Family Sharing's Ask to Buy turned on, a parent or guardian must approve every purchase.
+If a minor paid without a parent's or guardian's consent, the minor or the parent or guardian can ask to cancel the purchase through Apple's Report a Problem page above on iPhone, through Google Play's refund request above on Android, or by emailing the developer. With Family Sharing's Ask to Buy on iPhone, or purchase approvals in a Google Play family group on Android, turned on, a parent or guardian must approve every purchase.
 
 ### Ads
 
@@ -91,7 +91,7 @@ Watch an Ad for Packs on pack select is optional. Watching an ad to the end give
 
 ### Your game records
 
-Your game records are stored on your device and, if you use iCloud, backed up to your own iCloud. If you delete the app or lose the device without a backup, they cannot be brought back, and the developer cannot recover them. The Unlimited Pass comes back with Restore Purchases, backup or not.
+Your game records are stored on your device and backed up to your own iCloud on iPhone if you use iCloud, or to your own Google Account on Android if Google Account backup is on. If you delete the app or lose the device without a backup, they cannot be brought back, and the developer cannot recover them. The Unlimited Pass comes back with Restore Purchases, backup or not.
 
 ### How the game is provided
 
@@ -115,7 +115,7 @@ summer.riversound@gmail.com
 
 ## 日本語
 
-施行日: 2026-10-19
+施行日: 2026-11-29
 
 この規約は、神引きシミュレーター（以下「ゲーム」）を利用するための条件です。ゲームをダウンロードまたは利用すると、この規約に同意したものとみなします。ゲームは実在する鳥のトレーディングカードのパックを開けるゲームです。
 
@@ -129,15 +129,15 @@ summer.riversound@gmail.com
 
 ### 無制限パス
 
-無制限パスは、実際にお金を払って購入する商品です。一度購入すると、すべての地域のパックを1つまたは3つずつ制限なく開けられます。期限はなく、ゲームが提供されている間ずっと使えます。価格は支払いの前にショップとApp Storeの購入画面に表示され、各国の価格はAppleが定めます（税込）。決済はApp StoreでAppleが処理し、Appleの規約に従います。パスは購入したApple Accountに結びつき、同じアカウントでサインインした端末でショップの「購入を復元」を押すと取り戻せます。
+無制限パスは、実際にお金を払って購入する商品です。一度購入すると、すべての地域のパックを1つまたは3つずつ制限なく開けられます。期限はなく、ゲームが提供されている間ずっと使えます。価格は支払いの前にショップと購入画面（iPhoneではApp Store、AndroidではGoogle Play）に表示され、各国の価格はiPhoneではAppleが、AndroidではGoogle Playが表示する金額です（税込）。iPhoneでは、決済はApp StoreでAppleが処理し、Appleの規約に従います。パスは購入したApple Accountに結びつき、同じアカウントでサインインした端末でショップの「購入を復元」を押すと取り戻せます。Androidでは、決済はGoogle PlayでGoogleが処理し、Google Playの規約に従います。パスは購入したGoogleアカウントに結びつき、同じアカウントでGoogle Playにログインした端末でショップの「購入を復元」を押すと取り戻せます。iPhoneで購入したパスとAndroidで購入したパスは、互いに引き継げません。
 
 ### キャンセル・返品と返金
 
-無制限パスは購入後すぐに使えるデジタルコンテンツのため、購入後のキャンセル・返品はお受けしていません。決済と返金はAppleが処理するため、開発者が直接返金することはできません。返金を希望する場合はAppleの「問題を報告する」ページ（<https://reportaproblem.apple.com>）からお申し込みください。Appleの手続きと基準に従って処理されます。返金されると、無制限パスはゲームで無効になります。お困りのときは下のお問い合わせ先にご連絡ください。
+無制限パスは購入後すぐに使えるデジタルコンテンツのため、購入後のキャンセル・返品はお受けしていません。決済と返金は、iPhoneではAppleが、AndroidではGoogleが処理します。iPhoneでは開発者が直接返金することはできず、返金を希望する場合はAppleの「問題を報告する」ページ（<https://reportaproblem.apple.com>）からお申し込みください。Appleの手続きと基準に従って処理されます。Androidでは、Google Playのヘルプにある返金の申し込み方法（<https://support.google.com/googleplay/answer/2479637>）でお申し込みください。Googleの手続きと基準に従って処理されます。iPhoneでは、返金されると無制限パスはゲームで無効になります。お困りのときは下のお問い合わせ先にご連絡ください。
 
 ### 未成年者の購入
 
-未成年者が法定代理人（保護者など）の同意を得ずに購入した場合、未成年者本人または法定代理人はその購入を取り消すことができます。上のAppleの「問題を報告する」ページか、お問い合わせ先にご連絡ください。ファミリー共有の「承認と購入のリクエスト」をオンにすると、保護者が承認しないと購入できません。
+未成年者が法定代理人（保護者など）の同意を得ずに購入した場合、未成年者本人または法定代理人はその購入を取り消すことができます。iPhoneでは上のAppleの「問題を報告する」ページ、Androidでは上のGoogle Playの返金の申し込み、またはお問い合わせ先にご連絡ください。iPhoneではファミリー共有の「承認と購入のリクエスト」を、AndroidではGoogle Playのファミリーグループの購入の承認をオンにすると、保護者が承認しないと購入できません。
 
 ### 広告
 
@@ -145,7 +145,7 @@ summer.riversound@gmail.com
 
 ### ゲームの記録
 
-ゲームの記録は端末に保存され、iCloudを使っていれば本人のiCloudにバックアップされます。バックアップがないままアプリを削除したり端末をなくしたりすると元に戻せず、開発者も復旧できません。無制限パスは、バックアップと関係なく「購入を復元」で取り戻せます。
+ゲームの記録は端末に保存され、iPhoneではiCloudを使っていれば本人のiCloudに、AndroidではGoogleアカウントのバックアップがオンなら本人のGoogleアカウントにバックアップされます。バックアップがないままアプリを削除したり端末をなくしたりすると元に戻せず、開発者も復旧できません。無制限パスは、バックアップと関係なく「購入を復元」で取り戻せます。
 
 ### ゲームの提供
 
