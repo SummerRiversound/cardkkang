@@ -22,6 +22,7 @@ lang: ko
 - 매일 알림: 켠 경우에만 기기 안에서 알림을 예약하고, 아무것도 내보내지 않습니다.
 - 위젯과 함께 집중: 게임이 기기에 써 둔 내용만 보여 주고, 아무것도 내보내지 않습니다.
 - Game Center(iPhone): 로그인한 경우 업적 달성 정도를 Apple의 Game Center에 기록합니다. 개발자는 받지 않습니다.
+- Google Play 게임즈(Android): 로그인한 경우 업적 달성 정도를 Google Play 게임즈에 기록합니다. 개발자는 이용자 개인의 업적을 받지 않습니다.
 
 ### 기기에 저장하는 것
 
@@ -79,7 +80,11 @@ iPhone에서는 홈 화면·잠금 화면 위젯과 함께 집중의 실시간 �
 
 ### Game Center
 
-Game Center는 iPhone에만 있습니다. iPhone이 Game Center에 로그인되어 있으면 게임은 도감 완성 도장, 버드정원, 연속 기록 같은 업적의 달성 정도를 Apple의 Game Center에 기록해, Game Center와 게임 앱에서 볼 수 있게 합니다. 업적은 Apple이 이용자의 Game Center 계정에 보관하며, 개발자는 이용자 개인의 업적이나 계정 정보를 받지 않습니다. 순위표는 없습니다. 로그인하지 않아도 게임은 그대로 즐길 수 있고, 로그인은 기록 화면의 Game Center 버튼에서만 권합니다. iPhone 설정 → Game Center에서 로그아웃하거나 친구에게 보이는 정보를 바꿀 수 있습니다. Apple의 처리 방식은 Apple 개인정보 처리방침에 있습니다. Android에는 업적 기능이 없습니다.
+Game Center는 iPhone에만 있습니다. iPhone이 Game Center에 로그인되어 있으면 게임은 도감 완성 도장, 버드정원, 연속 기록 같은 업적의 달성 정도를 Apple의 Game Center에 기록해, Game Center와 게임 앱에서 볼 수 있게 합니다. 업적은 Apple이 이용자의 Game Center 계정에 보관하며, 개발자는 이용자 개인의 업적이나 계정 정보를 받지 않습니다. 순위표는 없습니다. 로그인하지 않아도 게임은 그대로 즐길 수 있고, 로그인은 기록 화면의 Game Center 버튼에서만 권합니다. iPhone 설정 → Game Center에서 로그아웃하거나 친구에게 보이는 정보를 바꿀 수 있습니다. Apple의 처리 방식은 Apple 개인정보 처리방침에 있습니다.
+
+### Google Play 게임즈
+
+Android에서는 같은 업적을 Google Play 게임즈에 기록합니다. 기기가 Google Play 게임즈 프로필로 로그인되어 있으면 게임을 시작할 때 Google이 자동으로 로그인하고, 게임은 업적의 달성 정도를 Google Play 게임즈에 기록해 Google Play 게임즈에서 볼 수 있게 합니다. 업적은 Google이 이용자의 Google Play 게임즈 프로필에 보관하며, 개발자는 이용자 개인의 업적이나 계정 정보를 받지 않습니다. 순위표는 없습니다. 로그인하지 않아도 게임은 그대로 즐길 수 있고, 로그인하지 않은 경우에는 기록 화면의 업적 버튼에서만 로그인을 권합니다. Google Play 게임즈 앱이나 Google Play 스토어의 설정에서 프로필과 공개 범위를 바꿀 수 있습니다. Google의 처리 방식은 Google 개인정보처리방침에 있습니다.
 
 ### 그림 공유
 
@@ -108,6 +113,7 @@ Game Center는 iPhone에만 있습니다. iPhone이 Game Center에 로그인되�
 - Google 계정 백업(Android): 이용자의 Google 계정에 남으며, 다음 백업 때 그때의 기록으로 바뀝니다. Google 계정의 백업 관리에서 지울 수 있습니다.
 - 예약된 알림: 매일 알림을 끄거나 앱을 지우면 함께 지워집니다.
 - Game Center 업적(iPhone): 이용자의 Game Center 계정에 남으며, Apple의 방침에 따릅니다.
+- Google Play 게임즈 업적(Android): 이용자의 Google Play 게임즈 프로필에 남으며, Google의 방침에 따릅니다.
 - Google이 수집한 정보: Google의 개인정보처리방침에 따릅니다.
 - 문의 메일: 답변을 마치면 지체 없이 지웁니다. 다만 법이 보관을 요구하는 경우(전자상거래법상 소비자 불만·분쟁 처리 기록 3년)에는 그 기간 동안 보관한 뒤 지웁니다.
 
@@ -162,6 +168,7 @@ Effective: 2026-11-29
 - Daily reminder: only if you turn it on, notifications are scheduled on your device; nothing is sent.
 - Widgets and Focus Together: they show only what the game wrote on your device; nothing is sent.
 - Game Center (iPhone): if you are signed in, your achievement progress is recorded in Apple's Game Center. The developer never receives it.
+- Google Play Games (Android): if you are signed in, your achievement progress is recorded in Google Play Games. The developer never receives your own achievements.
 
 ### What stays on your device
 
@@ -219,7 +226,11 @@ On iPhone there are Home Screen and Lock Screen widgets and Focus Together's Liv
 
 ### Game Center
 
-Game Center is on iPhone only. If your iPhone is signed in to Game Center, the game records your progress on achievements such as completed dex stamps, the Bird Garden and your streak in Apple's Game Center, so you can see them in Game Center and the Games app. Apple keeps them in your Game Center account; the developer never receives your own achievements or account details. There are no leaderboards. You can play the whole game without signing in, and the game suggests signing in only from the Game Center button on the records screen. You can sign out or change what friends see in iPhone Settings → Game Center. How Apple handles your data: Apple's Privacy Policy. Android has no achievements.
+Game Center is on iPhone only. If your iPhone is signed in to Game Center, the game records your progress on achievements such as completed dex stamps, the Bird Garden and your streak in Apple's Game Center, so you can see them in Game Center and the Games app. Apple keeps them in your Game Center account; the developer never receives your own achievements or account details. There are no leaderboards. You can play the whole game without signing in, and the game suggests signing in only from the Game Center button on the records screen. You can sign out or change what friends see in iPhone Settings → Game Center. How Apple handles your data: Apple's Privacy Policy.
+
+### Google Play Games
+
+On Android the same achievements are recorded in Google Play Games. If your device is signed in to a Google Play Games profile, Google signs you in when the game starts, and the game records your progress on achievements in Google Play Games, where you can see them. Google keeps them in your Google Play Games profile; the developer never receives your own achievements or account details. There are no leaderboards. You can play the whole game without signing in, and if you are not signed in the game suggests it only from the achievements button on the records screen. You can change your profile and who can see it in the Google Play Games app or the Google Play Store's settings. How Google handles your data: Google's Privacy Policy.
 
 ### Sharing a picture
 
@@ -248,6 +259,7 @@ For ads, the information in "Ads" above is transferred abroad as follows.
 - Google Account backup (Android): stays in your Google Account and is replaced by your records at the next backup. You can delete it in your Google Account's backup management.
 - Scheduled reminders: deleted when you turn the daily reminder off or delete the app.
 - Game Center achievements (iPhone): stay in your Game Center account, under Apple's policy.
+- Google Play Games achievements (Android): stay in your Google Play Games profile, under Google's policy.
 - Information Google collects: kept under Google's Privacy Policy.
 - Emails: deleted without delay once answered, except where the law requires keeping them (Korean e-commerce law keeps consumer complaint records for 3 years), after which they are deleted.
 
@@ -297,6 +309,7 @@ summer.riversound@gmail.com
 - 毎日のお知らせ: オンにした場合だけ端末の中で通知を登録し、何も外へ送りません。
 - ウィジェットといっしょに集中: ゲームが端末に書いた内容だけを表示し、何も外へ送りません。
 - Game Center（iPhone）: サインインしている場合、実績の達成度をAppleのGame Centerに記録します。開発者は受け取りません。
+- Google Play ゲーム（Android）: ログインしている場合、実績の達成度をGoogle Play ゲームに記録します。開発者は利用者個人の実績を受け取りません。
 
 ### 端末に保存するもの
 
@@ -354,7 +367,11 @@ iPhoneにはホーム画面・ロック画面のウィジェットと、いっ�
 
 ### Game Center
 
-Game CenterはiPhoneだけにあります。iPhoneがGame Centerにサインインしている場合、ゲームは図鑑完成のスタンプ、バードガーデン、連続記録などの実績の達成度をAppleのGame Centerに記録し、Game CenterとゲームAppで見られるようにします。実績はAppleが利用者のGame Centerアカウントに保管し、開発者は利用者個人の実績やアカウントの情報を受け取りません。ランキングはありません。サインインしなくてもゲームはそのまま楽しめ、サインインは記録画面のGame Centerボタンからだけご案内します。iPhoneの設定 → Game Centerで、サインアウトしたり、フレンドに見える情報を変えたりできます。Appleによる取り扱いは、Appleのプライバシーポリシーをご覧ください。Androidには実績の機能はありません。
+Game CenterはiPhoneだけにあります。iPhoneがGame Centerにサインインしている場合、ゲームは図鑑完成のスタンプ、バードガーデン、連続記録などの実績の達成度をAppleのGame Centerに記録し、Game CenterとゲームAppで見られるようにします。実績はAppleが利用者のGame Centerアカウントに保管し、開発者は利用者個人の実績やアカウントの情報を受け取りません。ランキングはありません。サインインしなくてもゲームはそのまま楽しめ、サインインは記録画面のGame Centerボタンからだけご案内します。iPhoneの設定 → Game Centerで、サインアウトしたり、フレンドに見える情報を変えたりできます。Appleによる取り扱いは、Appleのプライバシーポリシーをご覧ください。
+
+### Google Play ゲーム
+
+Androidでは同じ実績をGoogle Play ゲームに記録します。端末がGoogle Play ゲームのプロフィールでログインしている場合、ゲームの起動時にGoogleが自動でログインし、ゲームは実績の達成度をGoogle Play ゲームに記録して、Google Play ゲームで見られるようにします。実績はGoogleが利用者のGoogle Play ゲームのプロフィールに保管し、開発者は利用者個人の実績やアカウントの情報を受け取りません。ランキングはありません。ログインしなくてもゲームはそのまま楽しめ、ログインしていない場合は記録画面の実績ボタンからだけご案内します。プロフィールと公開範囲は、Google Play ゲーム アプリやGoogle Play ストアの設定で変えられます。Googleによる取り扱いは、Googleのプライバシーポリシーをご覧ください。
 
 ### 画像の共有
 
@@ -385,6 +402,7 @@ Game CenterはiPhoneだけにあります。iPhoneがGame Centerにサインイ�
 - Googleアカウントのバックアップ（Android）: 利用者のGoogleアカウントに残り、次のバックアップのときにその時点の記録に置き換わります。Googleアカウントのバックアップの管理で削除できます。
 - 登録した通知: 毎日のお知らせをオフにするか、アプリを削除すると一緒に消えます。
 - Game Centerの実績（iPhone）: 利用者のGame Centerアカウントに残り、Appleのポリシーに従います。
+- Google Play ゲームの実績（Android）: 利用者のGoogle Play ゲームのプロフィールに残り、Googleのポリシーに従います。
 - Googleが収集した情報: Googleのプライバシーポリシーに従います。
 - お問い合わせメール: 返信が終わったら遅滞なく削除します。ただし法律が保存を求める場合（韓国の電子商取引法による苦情・紛争処理の記録は3年）は、その期間保存した後に削除します。
 
