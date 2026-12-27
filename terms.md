@@ -7,7 +7,9 @@ lang: ko
 
 ## 한국어
 
-시행일: 2026-11-29
+시행일: 2027-01-10
+
+이 약관은 2027년 1월 10일 0시(한국 시간)부터 적용합니다. 그 전까지는 2026년 11월 29일에 시행한 이전 약관(<https://summerriversound.github.io/cardkkang/terms-2026-11-29.html>)이 적용됩니다.
 
 이 약관은 카드깡 시뮬레이터(이하 '게임')를 쓰는 조건입니다. 게임을 내려받거나 쓰면 이 약관에 동의한 것으로 봅니다. 게임은 실제 새가 그려진 수집 카드 팩을 여는 게임이며, 신용카드나 현금과는 관계가 없습니다.
 
@@ -33,7 +35,7 @@ lang: ko
 
 ### 광고
 
-팩 고르기의 '광고 보고 팩 열기'는 선택입니다. 광고를 끝까지 보면 팩을 받으며(그날 첫 광고는 2개, 그다음은 1개), 하루에 볼 수 있는 광고 수에는 상한이 있습니다. 광고는 Google이 고르고 보여 주며, 광고 속 상품이나 서비스는 광고주의 것입니다. 광고를 불러오지 못하거나 끝까지 보지 않으면 팩을 받지 못하며, 그때는 하루 횟수가 줄지 않습니다. 수수께끼 새를 세 번 모두 틀렸을 때 나오는 '광고 보고 한 번 더'도 선택이며, 광고를 끝까지 보면 그 주에 한 번 더 찍을 수 있습니다. 이 광고는 하루 광고 수에 들어가지 않고, 무제한 이용권이 있으면 광고 없이 한 번 더 찍을 수 있습니다. 광고와 관련된 정보 처리는 개인정보 처리방침에 있습니다.
+팩 고르기의 '광고 보고 팩 열기'는 선택입니다. 광고를 끝까지 보면 팩을 받으며(그날 첫 광고는 2개, 그다음은 1개), 하루에 볼 수 있는 광고 수에는 상한이 있습니다. 광고는 Google이 고르고 보여 주며, 광고 속 상품이나 서비스는 광고주의 것입니다. 광고를 불러오지 못하거나 끝까지 보지 않으면 팩을 받지 못하며, 그때는 하루 횟수가 줄지 않습니다. 연 팩의 결과 화면에 나오는 '×2'도 선택이며, 광고를 끝까지 보면 그 팩에서 받는 모이가 두 배가 되고 같은 하루 횟수에 들어갑니다. 수수께끼 새를 세 번 모두 틀렸을 때 나오는 '광고 보고 한 번 더'도 선택이며, 광고를 끝까지 보면 그 주에 한 번 더 찍을 수 있습니다. 이 광고는 하루 광고 수에 들어가지 않고, 무제한 이용권이 있으면 광고 없이 한 번 더 찍을 수 있습니다. 연 팩의 결과 화면을 '받기'로 닫을 때 가끔 광고를 권하는 안내 창이 나옵니다. 5초 안에 '안 볼래요'를 누르지 않으면 광고가 저절로 시작되고, 끝까지 보면 팩 1개를 받습니다. 거절하거나 광고를 중간에 닫으면 팩을 받지 못할 뿐 잃는 것은 없습니다. 이 광고는 하루에 3번까지만 권하고, 위의 하루 광고 수에 들어가지 않으며, 무제한 이용권이 있으면 나오지 않습니다. 광고와 관련된 정보 처리는 개인정보 처리방침에 있습니다.
 
 ### 게임 기록
 
@@ -61,7 +63,9 @@ summer.riversound@gmail.com
 
 ## English
 
-Effective: 2026-11-29
+Effective: 2027-01-10
+
+These terms apply from 00:00 on January 10, 2027 (Korea time). Until then, the previous terms, effective November 29, 2026 (<https://summerriversound.github.io/cardkkang/terms-2026-11-29.html>), apply.
 
 These terms are the conditions for using TCG Pack Simulator (the "game"). By downloading or using the game, you agree to them. The game is about opening packs of collectible cards showing real birds; it has nothing to do with credit cards or cash.
 
@@ -87,7 +91,7 @@ If a minor paid without a parent's or guardian's consent, the minor or the paren
 
 ### Ads
 
-Watch an Ad for Packs on pack select is optional. Watching an ad to the end gives you packs (two for the day's first ad, one for each after), and the number of ads per day is limited. Google chooses and shows the ads; the products and services in them belong to the advertisers. If an ad fails to load or you close it early, you get no pack, and it does not count toward the daily limit. One More Guess with an Ad, offered after three wrong guesses at the Mystery Bird, is optional too: watching that ad to the end gives you one more guess that week. It does not count toward the daily limit, and with the unlimited pass you get the extra guess without an ad. How ad data is handled is in the privacy policy.
+Watch an Ad for Packs on pack select is optional. Watching an ad to the end gives you packs (two for the day's first ad, one for each after), and the number of ads per day is limited. Google chooses and shows the ads; the products and services in them belong to the advertisers. If an ad fails to load or you close it early, you get no pack, and it does not count toward the daily limit. ×2 on the results of opened packs is optional too: watching that ad to the end doubles the Seeds from those packs, and it counts toward the same daily limit. One More Guess with an Ad, offered after three wrong guesses at the Mystery Bird, is optional too: watching that ad to the end gives you one more guess that week. It does not count toward the daily limit, and with the unlimited pass you get the extra guess without an ad. When you close the results of opened packs with Collect, a window sometimes offers you an ad. Unless you decline within 5 seconds, the ad starts by itself, and watching it to the end gives you one pack. If you decline or close the ad early, you get no pack and lose nothing. This ad is offered at most 3 times a day, does not count toward the daily limit above, and never appears with the unlimited pass. How ad data is handled is in the privacy policy.
 
 ### Your game records
 
@@ -115,7 +119,9 @@ summer.riversound@gmail.com
 
 ## 日本語
 
-施行日: 2026-11-29
+施行日: 2027-01-10
+
+この規約は2027年1月10日0時（韓国時間）から適用します。それまでは、2026年11月29日に施行した以前の規約（<https://summerriversound.github.io/cardkkang/terms-2026-11-29.html>）を適用します。
 
 この規約は、神引きシミュレーター（以下「ゲーム」）を利用するための条件です。ゲームをダウンロードまたは利用すると、この規約に同意したものとみなします。ゲームは実在する鳥のトレーディングカードのパックを開けるゲームです。
 
@@ -141,7 +147,7 @@ summer.riversound@gmail.com
 
 ### 広告
 
-パック選択の「広告を見てパック開封」は任意です。広告を最後まで見るとパックがもらえ（その日の最初の広告は2つ、その後は1つ）、1日に見られる広告の数には上限があります。広告はGoogleが選んで表示し、広告の中の商品やサービスは広告主のものです。広告を読み込めなかったり途中で閉じたりした場合はパックはもらえず、その回数は1日の上限に数えません。なぞの鳥を3回とも外したときに出る「広告を見てもう一回」も任意で、広告を最後まで見るとその週にもう一回だけ選べます。この広告は1日の上限に数えず、無制限パスがあれば広告なしでもう一回選べます。広告に関する情報の取り扱いはプライバシーポリシーにあります。
+パック選択の「広告を見てパック開封」は任意です。広告を最後まで見るとパックがもらえ（その日の最初の広告は2つ、その後は1つ）、1日に見られる広告の数には上限があります。広告はGoogleが選んで表示し、広告の中の商品やサービスは広告主のものです。広告を読み込めなかったり途中で閉じたりした場合はパックはもらえず、その回数は1日の上限に数えません。開けたパックの結果画面に出る「×2」も任意で、広告を最後まで見るとそのパックでもらえるエサが2倍になり、同じ1日の上限に数えます。なぞの鳥を3回とも外したときに出る「広告を見てもう一回」も任意で、広告を最後まで見るとその週にもう一回だけ選べます。この広告は1日の上限に数えず、無制限パスがあれば広告なしでもう一回選べます。開けたパックの結果を「受け取る」で閉じるとき、広告の案内の画面が時々出ます。5秒の間に断らなければ広告が自動で始まり、最後まで見るとパックが1つもらえます。断ったり広告を途中で閉じたりしてもパックがもらえないだけで、失うものはありません。この広告の案内は1日3回までで、上の1日の上限に数えず、無制限パスがあれば出ません。広告に関する情報の取り扱いはプライバシーポリシーにあります。
 
 ### ゲームの記録
 

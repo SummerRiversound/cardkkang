@@ -7,7 +7,9 @@ lang: ko
 
 ## 한국어
 
-시행일: 2026-11-29
+시행일: 2027-01-10
+
+이 방침은 2027년 1월 10일 0시(한국 시간)부터 적용합니다. 그 전까지는 2026년 11월 29일에 시행한 이전 방침(<https://summerriversound.github.io/cardkkang/privacy-2026-11-29.html>)이 적용됩니다.
 
 **카드깡 시뮬레이터에는 회원 가입이 없고, 개발자가 운영하는 서버도 없습니다.** 게임 기록은 이용자의 기기와 본인의 백업(iPhone에서는 iCloud, Android에서는 Google 계정)에만 저장됩니다. 다만 보상형 광고를 보여 주는 Google과, 결제를 처리하는 Apple(iPhone)과 Google(Android)은 아래와 같이 정보를 처리합니다.
 
@@ -26,19 +28,19 @@ lang: ko
 
 ### 기기에 저장하는 것
 
-모은 카드와 도감, 가진 팩과 모이, 팩을 연 기록, 게임 설정, Apple이나 Google Play가 알려 준 연령대는 이용자의 기기 안에 저장합니다. 개발자에게 보내지 않으며, 개발자는 열람할 수 없습니다. 앱을 지우면 함께 지워집니다.
+모은 카드와 도감, 가진 팩과 모이, 팩을 연 기록, 게임 설정, 광고 횟수 기록(그날 본 광고의 수, 팩을 연 뒤 광고를 권한 횟수와 거절한 횟수, 마지막으로 권했을 때까지 연 팩의 수, 마지막 광고가 끝난 시각), Apple이나 Google Play가 알려 준 연령대는 이용자의 기기 안에 저장합니다. 개발자에게 보내지 않으며, 개발자는 열람할 수 없습니다. 앱을 지우면 함께 지워집니다.
 
 ### iCloud 백업
 
-iPhone이 iCloud에 로그인되어 있으면 게임 기록(카드, 도감, 팩, 모이, 기록, 설정)을 이용자 본인의 iCloud에 백업해, 앱을 다시 설치하거나 기기를 바꿨을 때 되살릴 수 있게 합니다. 백업은 Apple이 이용자의 Apple 계정에 보관하며, 개발자는 볼 수도 지울 수도 없습니다. 무제한 이용권과 연령대는 백업에 넣지 않으며, 이용권은 상점의 '구매 복원'으로 되찾습니다. iCloud에 로그인하지 않은 기기에서는 백업하지 않습니다.
+iPhone이 iCloud에 로그인되어 있으면 게임 기록(카드, 도감, 팩, 모이, 기록, 설정)을 이용자 본인의 iCloud에 백업해, 앱을 다시 설치하거나 기기를 바꿨을 때 되살릴 수 있게 합니다. 백업은 Apple이 이용자의 Apple 계정에 보관하며, 개발자는 볼 수도 지울 수도 없습니다. 무제한 이용권, 연령대, 광고 횟수 기록은 백업에 넣지 않으며, 이용권은 상점의 '구매 복원'으로 되찾습니다. iCloud에 로그인하지 않은 기기에서는 백업하지 않습니다.
 
 ### Android 백업 (Google 계정)
 
-Android에서는 Android의 자동 백업이 게임 기록 파일 세 개(카드·도감·팩·모이가 든 저장 파일, 기록, 설정)만 이용자 본인의 Google 계정 백업에 담습니다. Android가 하루에 한 번쯤 스스로 백업하고, 새 휴대폰이나 초기화한 휴대폰에 게임을 설치하면 되살립니다. Android 12 이상에서 휴대폰끼리 데이터를 옮길 때도 같은 세 파일만 옮깁니다. 공유용 그림, 관찰 수첩 사진, 광고 SDK의 데이터, 임시 파일은 넣지 않습니다. 백업은 Google이 이용자의 Google 계정에 보관하며, 개발자는 볼 수 없습니다. 저장 파일에는 무제한 이용권을 가졌다는 표시와 연령대도 들어 있어 함께 백업됩니다. 이용권은 같은 Google 계정이면 Google Play에서 다시 받습니다. Google 계정 백업이 꺼져 있으면 백업하지 않습니다. Android에서는 게임 설정에 iCloud 백업 칸이 보이지 않습니다.
+Android에서는 Android의 자동 백업이 게임 기록 파일 세 개(카드·도감·팩·모이가 든 저장 파일, 기록, 설정)만 이용자 본인의 Google 계정 백업에 담습니다. Android가 하루에 한 번쯤 스스로 백업하고, 새 휴대폰이나 초기화한 휴대폰에 게임을 설치하면 되살립니다. Android 12 이상에서 휴대폰끼리 데이터를 옮길 때도 같은 세 파일만 옮깁니다. 공유용 그림, 관찰 수첩 사진, 광고 SDK의 데이터, 임시 파일은 넣지 않습니다. 백업은 Google이 이용자의 Google 계정에 보관하며, 개발자는 볼 수 없습니다. 저장 파일에는 무제한 이용권을 가졌다는 표시와 연령대, 광고 횟수 기록도 들어 있어 함께 백업됩니다. 이용권은 같은 Google 계정이면 Google Play에서 다시 받습니다. Google 계정 백업이 꺼져 있으면 백업하지 않습니다. Android에서는 게임 설정에 iCloud 백업 칸이 보이지 않습니다.
 
 ### 광고 (Google AdMob)
 
-팩 고르기의 '광고 보고 팩 열기'와 수수께끼 새의 '광고 보고 한 번 더'는 Google LLC의 AdMob이 보여 주는 보상형 광고입니다. 광고는 이용자가 버튼을 눌렀을 때만 나옵니다. 이 게임에 들어 있는 Google의 SDK(Google Mobile Ads, User Messaging Platform)는 Google이 공개한 내용에 따라 다음 정보를 수집해 Google에 보냅니다.
+팩 고르기의 '광고 보고 팩 열기', 연 팩의 결과 화면에서 모이를 두 배로 받는 '×2', 수수께끼 새의 '광고 보고 한 번 더'는 Google LLC의 AdMob이 보여 주는 보상형 광고이며, 이용자가 그 버튼을 눌렀을 때만 나옵니다. 연 팩의 결과 화면을 '받기'로 닫을 때 가끔 권하는 광고는 같은 AdMob의 보상형 전면 광고입니다. 먼저 안내 창이 보상(팩 1개)을 알리고 5초를 세며, 그동안 '안 볼래요'를 누르지 않으면 광고가 저절로 시작됩니다. 이 광고는 하루에 3번까지만 권합니다. 13세 미만으로 확인되면 어떤 광고도 불러오지 않으며, 1.0.4 버전부터는 무제한 이용권이 있어도 불러오지 않습니다. 이 게임에 들어 있는 Google의 SDK(Google Mobile Ads, User Messaging Platform)는 Google이 공개한 내용에 따라 다음 정보를 수집해 Google에 보냅니다.
 
 - 기기 식별자: 광고 횟수 제한과 부정 방지에 쓰는 기기의 식별자 (iPhone에서는 광고 식별자 IDFA를 받지 않고, Android에서는 Android 광고 ID를 받을 수 있습니다)
 - 광고 데이터: 어떤 광고를 보고 눌렀는지
@@ -104,7 +106,7 @@ Android에서는 같은 업적을 Google Play 게임즈에 기록합니다. 기�
 - 이전 시기와 방법: 게임을 열 때와 광고를 불러오고 볼 때, 게임 안의 Google SDK가 암호화된 인터넷 통신으로 보냅니다
 - 이용 목적: 광고 보여 주기와 측정, 부정 방지, 분석 (맞춤 광고에는 쓰지 않습니다)
 - 보유 기간: Google의 개인정보처리방침에서 정한 기간
-- 거부 방법과 영향: 광고는 버튼을 눌렀을 때만 나오지만, 바로 보여 줄 수 있도록 팩이 떨어진 화면에서 미리 불러 둡니다. 개인정보 옵션으로 광고 동의를 거부할 수 있습니다. 거부해도 오늘의 팩과 무제한 이용권은 그대로 쓸 수 있고, 광고로 받는 팩만 받지 못할 수 있습니다
+- 거부 방법과 영향: 광고는 버튼을 눌렀을 때와 팩을 연 뒤의 안내 창에서 거절하지 않았을 때만 나오지만, 바로 보여 줄 수 있도록 게임을 열 때부터 미리 불러 둡니다. 개인정보 옵션으로 광고 동의를 거부할 수 있습니다. 거부해도 오늘의 팩과 무제한 이용권은 그대로 쓸 수 있고, 광고로 받는 보상만 받지 못할 수 있습니다
 
 ### 보관 기간과 파기
 
@@ -153,7 +155,9 @@ summer.riversound@gmail.com
 
 ## English
 
-Effective: 2026-11-29
+Effective: 2027-01-10
+
+This policy applies from 00:00 on January 10, 2027 (Korea time). Until then, the previous policy, effective November 29, 2026 (<https://summerriversound.github.io/cardkkang/privacy-2026-11-29.html>), applies.
 
 **TCG Pack Simulator has no sign-up, and the developer runs no servers.** Your game records stay on your device and in your own backup (iCloud on iPhone, your Google Account on Android). Google, which shows the rewarded ads, and Apple (iPhone) and Google (Android), which handle payment, process information as described below.
 
@@ -172,19 +176,19 @@ Effective: 2026-11-29
 
 ### What stays on your device
 
-Your cards and dex, the packs and Seeds you hold, your pack-opening history, the game's settings and the age range Apple or Google Play shared are stored on your device. They are not sent to the developer, and the developer cannot read them. Deleting the app deletes them.
+Your cards and dex, the packs and Seeds you hold, your pack-opening history, the game's settings, ad counts (how many ads you watched that day, how often an ad was offered after opening packs and how often you declined, how many packs you had opened at the last offer, and when the last ad ended) and the age range Apple or Google Play shared are stored on your device. They are not sent to the developer, and the developer cannot read them. Deleting the app deletes them.
 
 ### iCloud backup
 
-If your iPhone is signed in to iCloud, the game backs up your records (cards, dex, packs, Seeds, history and settings) to your own iCloud, so you can bring them back after reinstalling or on a new device. Apple keeps the backup in your Apple Account; the developer can neither see nor delete it. The Unlimited Pass and your age range are not part of the backup; the pass comes back with Restore Purchases in the shop. Nothing is backed up on a device that is not signed in to iCloud.
+If your iPhone is signed in to iCloud, the game backs up your records (cards, dex, packs, Seeds, history and settings) to your own iCloud, so you can bring them back after reinstalling or on a new device. Apple keeps the backup in your Apple Account; the developer can neither see nor delete it. The Unlimited Pass, your age range and the ad counts are not part of the backup; the pass comes back with Restore Purchases in the shop. Nothing is backed up on a device that is not signed in to iCloud.
 
 ### Android backup (Google Account)
 
-On Android, Android's Auto Backup puts only three game files (the save with your cards, dex, packs and Seeds, your history, and your settings) in your own Google Account backup. Android backs them up by itself about once a day and brings them back when you install the game on a new or reset phone. On Android 12 and later, moving data from phone to phone carries the same three files only. Pictures made for sharing, the Field Notebook's photos, the ad SDK's data and caches are left out. Google keeps the backup in your Google Account; the developer cannot see it. The save also holds the mark that you own the Unlimited Pass and your age range, so they are backed up too. With the same Google Account, the pass comes back from Google Play. Nothing is backed up while Google Account backup is off. On Android, the iCloud backup row does not appear in the game's settings.
+On Android, Android's Auto Backup puts only three game files (the save with your cards, dex, packs and Seeds, your history, and your settings) in your own Google Account backup. Android backs them up by itself about once a day and brings them back when you install the game on a new or reset phone. On Android 12 and later, moving data from phone to phone carries the same three files only. Pictures made for sharing, the Field Notebook's photos, the ad SDK's data and caches are left out. Google keeps the backup in your Google Account; the developer cannot see it. The save also holds the mark that you own the Unlimited Pass, your age range and the ad counts, so they are backed up too. With the same Google Account, the pass comes back from Google Play. Nothing is backed up while Google Account backup is off. On Android, the iCloud backup row does not appear in the game's settings.
 
 ### Ads (Google AdMob)
 
-Watch an Ad for Packs on pack select and One More Guess with an Ad on the Mystery Bird show rewarded ads from Google LLC's AdMob. An ad plays only when you tap one of those buttons. Google's SDKs in this game (Google Mobile Ads and the User Messaging Platform) collect the following and send it to Google, as Google discloses:
+Watch an Ad for Packs on pack select, ×2 on the results of opened packs (double Seeds) and One More Guess with an Ad on the Mystery Bird show rewarded ads from Google LLC's AdMob, which play only when you tap one of those buttons. The ad sometimes offered when you close the results of opened packs with Collect is a rewarded interstitial ad, also from AdMob. A window first tells you the reward (1 pack) and counts down 5 seconds; unless you decline in that time, the ad starts by itself. It is offered at most 3 times a day. No ad of any kind is loaded if you are confirmed to be under 13 or, from version 1.0.4, if you have the Unlimited Pass. Google's SDKs in this game (Google Mobile Ads and the User Messaging Platform) collect the following and send it to Google, as Google discloses:
 
 - Device identifiers: identifiers of the device used for frequency capping and fraud prevention (never the advertising identifier, IDFA, on iPhone; on Android, this may include the Android advertising ID)
 - Advertising data: which ads you saw and tapped
@@ -250,7 +254,7 @@ For ads, the information in "Ads" above is transferred abroad as follows.
 - When and how: when the game starts and when an ad loads and plays, sent by Google's SDK in the game over encrypted connections
 - Purpose: showing and measuring ads, fraud prevention and analytics (never personalized ads)
 - Retention: as set out in Google's Privacy Policy
-- How to refuse, and what happens: an ad only plays when you tap the ad button, though one is loaded ahead once you run out of packs so it can start at once; you can refuse ad consent with Privacy Options. Refusing never affects Daily Packs or the Unlimited Pass; you may only miss the packs that ads give
+- How to refuse, and what happens: an ad plays only when you tap an ad button or do not decline the window after opening packs, though ads are loaded ahead from the moment the game opens so they can start at once; you can refuse ad consent with Privacy Options. Refusing never affects Daily Packs or the Unlimited Pass; you may only miss the rewards that ads give
 
 ### Retention and deletion
 
@@ -294,7 +298,9 @@ summer.riversound@gmail.com
 
 ## 日本語
 
-施行日: 2026-11-29
+施行日: 2027-01-10
+
+このポリシーは2027年1月10日0時（韓国時間）から適用します。それまでは、2026年11月29日に施行した以前のポリシー（<https://summerriversound.github.io/cardkkang/privacy-2026-11-29.html>）を適用します。
 
 **神引きシミュレーターにはアカウント登録がなく、開発者が運営するサーバーもありません。** ゲームの記録は利用者の端末と本人のバックアップ（iPhoneではiCloud、AndroidではGoogleアカウント）にだけ保存されます。ただし、リワード広告を表示するGoogleと、決済を処理するApple（iPhone）とGoogle（Android）は、以下のとおり情報を取り扱います。
 
@@ -313,19 +319,19 @@ summer.riversound@gmail.com
 
 ### 端末に保存するもの
 
-集めたカードと図鑑、持っているパックとエサ、パックを開けた記録、ゲームの設定、AppleまたはGoogle Playが知らせた年齢層は、利用者の端末の中に保存します。開発者には送らず、開発者が閲覧することもできません。アプリを削除すると一緒に消えます。
+集めたカードと図鑑、持っているパックとエサ、パックを開けた記録、ゲームの設定、広告の回数の記録（その日に見た広告の数、パックを開けた後に広告を案内した回数と断った回数、最後に案内したときまでに開けたパックの数、最後の広告が終わった時刻）、AppleまたはGoogle Playが知らせた年齢層は、利用者の端末の中に保存します。開発者には送らず、開発者が閲覧することもできません。アプリを削除すると一緒に消えます。
 
 ### iCloudバックアップ
 
-iPhoneがiCloudにサインインしていれば、ゲームの記録（カード、図鑑、パック、エサ、記録、設定）を利用者本人のiCloudにバックアップし、再インストールや機種変更のときに元に戻せるようにします。バックアップはAppleが利用者のApple Accountに保管し、開発者は見ることも消すこともできません。無制限パスと年齢層はバックアップに含めず、パスはショップの「購入を復元」で取り戻します。iCloudにサインインしていない端末ではバックアップしません。
+iPhoneがiCloudにサインインしていれば、ゲームの記録（カード、図鑑、パック、エサ、記録、設定）を利用者本人のiCloudにバックアップし、再インストールや機種変更のときに元に戻せるようにします。バックアップはAppleが利用者のApple Accountに保管し、開発者は見ることも消すこともできません。無制限パス、年齢層、広告の回数の記録はバックアップに含めず、パスはショップの「購入を復元」で取り戻します。iCloudにサインインしていない端末ではバックアップしません。
 
 ### Androidのバックアップ（Googleアカウント）
 
-Androidでは、Androidの自動バックアップが、ゲームの記録のファイル3つ（カード・図鑑・パック・エサが入ったセーブファイル、記録、設定）だけを利用者本人のGoogleアカウントのバックアップに入れます。Androidが1日に1回ほど自動でバックアップし、新しいスマートフォンや初期化したスマートフォンにゲームをインストールすると元に戻します。Android 12以降でスマートフォンどうしでデータを移すときも、同じ3つのファイルだけを移します。共有用の画像、かんさつ手帳の写真、広告SDKのデータ、一時ファイルは含めません。バックアップはGoogleが利用者のGoogleアカウントに保管し、開発者は見ることができません。セーブファイルには無制限パスを持っているという印と年齢層も入っているため、一緒にバックアップされます。パスは、同じGoogleアカウントならGoogle Playから取り戻せます。Googleアカウントのバックアップがオフのときはバックアップしません。Androidでは、ゲームの設定にiCloudバックアップの欄は表示されません。
+Androidでは、Androidの自動バックアップが、ゲームの記録のファイル3つ（カード・図鑑・パック・エサが入ったセーブファイル、記録、設定）だけを利用者本人のGoogleアカウントのバックアップに入れます。Androidが1日に1回ほど自動でバックアップし、新しいスマートフォンや初期化したスマートフォンにゲームをインストールすると元に戻します。Android 12以降でスマートフォンどうしでデータを移すときも、同じ3つのファイルだけを移します。共有用の画像、かんさつ手帳の写真、広告SDKのデータ、一時ファイルは含めません。バックアップはGoogleが利用者のGoogleアカウントに保管し、開発者は見ることができません。セーブファイルには無制限パスを持っているという印と年齢層、広告の回数の記録も入っているため、一緒にバックアップされます。パスは、同じGoogleアカウントならGoogle Playから取り戻せます。Googleアカウントのバックアップがオフのときはバックアップしません。Androidでは、ゲームの設定にiCloudバックアップの欄は表示されません。
 
 ### 広告（Google AdMob）と情報の外部送信
 
-パック選択の「広告を見てパック開封」となぞの鳥の「広告を見てもう一回」は、Google LLCのAdMobが表示するリワード広告です。広告はそのボタンを押したときにだけ流れます。このゲームに含まれるGoogleのSDK（Google Mobile Ads、User Messaging Platform）は、Googleが公表している内容に従って、次の情報を収集してGoogleに送信します。
+パック選択の「広告を見てパック開封」、開けたパックの結果画面でエサを2倍にする「×2」、なぞの鳥の「広告を見てもう一回」は、Google LLCのAdMobが表示するリワード広告で、そのボタンを押したときにだけ流れます。開けたパックの結果を「受け取る」で閉じるときに時々案内する広告は、同じAdMobのリワードインタースティシャル広告です。先に案内の画面が特典（パック1つ）を知らせて5秒を数え、その間に断らなければ広告が自動で始まります。この広告の案内は1日3回までです。13歳未満と確認された場合は、どの広告も読み込みません。バージョン1.0.4からは、無制限パスがある場合も読み込みません。このゲームに含まれるGoogleのSDK（Google Mobile Ads、User Messaging Platform）は、Googleが公表している内容に従って、次の情報を収集してGoogleに送信します。
 
 - 端末の識別子: 広告の表示回数の制限と不正の防止に使う端末の識別子（iPhoneでは広告識別子IDFAを受け取らず、AndroidではAndroidの広告IDを受け取ることがあります）
 - 広告データ: どの広告を見て、タップしたか
@@ -393,7 +399,7 @@ Androidでは同じ実績をGoogle Play ゲームに記録します。端末がG
 - 時期と方法: ゲームの起動時と広告の読み込み・再生時に、ゲームの中のGoogle SDKが暗号化された通信で送ります
 - 利用目的: 広告の表示と効果測定、不正の防止、分析（パーソナライズ広告には使いません）
 - 保存期間: Googleのプライバシーポリシーで定める期間
-- 拒否の方法と影響: 広告はボタンを押したときだけ表示されますが、すぐ再生できるようにパックがなくなった画面で前もって読み込みます。プライバシーオプションで広告の同意を拒否できます。拒否しても今日のパックと無制限パスはそのまま使え、広告でもらえるパックをもらえないことがあるだけです
+- 拒否の方法と影響: 広告はボタンを押したときと、パックを開けた後の案内の画面で断らなかったときにだけ表示されますが、すぐ再生できるようにゲームを開いたときから前もって読み込みます。プライバシーオプションで広告の同意を拒否できます。拒否しても今日のパックと無制限パスはそのまま使え、広告でもらえる特典をもらえないことがあるだけです
 
 ### 保存期間と削除
 
