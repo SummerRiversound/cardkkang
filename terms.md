@@ -3,7 +3,7 @@ title: "이용약관 · Bird TCG Pack Simulator Terms of Use"
 description: "카드깡 시뮬레이터 이용약관. The terms of use of Bird TCG Pack Simulator."
 lang: ko
 ---
-# 카드깡 시뮬레이터 이용약관 / TCG Pack Simulator Terms of Use / 神引きシミュレーター 利用規約
+# 카드깡 시뮬레이터 이용약관 / TCG Pack Simulator Terms of Use / 野鳥パックシミュレーター 利用規約
 
 ## 한국어
 
@@ -123,7 +123,7 @@ summer.riversound@gmail.com
 
 この規約は2027年1月10日0時（韓国時間）から適用します。それまでは、2026年11月29日に施行した以前の規約（<https://summerriversound.github.io/cardkkang/terms-2026-11-29.html>）を適用します。
 
-この規約は、神引きシミュレーター（以下「ゲーム」）を利用するための条件です。ゲームをダウンロードまたは利用すると、この規約に同意したものとみなします。ゲームは実在する鳥のトレーディングカードのパックを開けるゲームです。
+この規約は、野鳥パックシミュレーター（以下「ゲーム」）を利用するための条件です。ゲームをダウンロードまたは利用すると、この規約に同意したものとみなします。ゲームは実在する鳥のトレーディングカードのパックを開けるゲームです。
 
 ### カード・パック・エサ
 

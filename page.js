@@ -111,9 +111,12 @@
       Site.pane(g, 48, 1000, 984, 302, 4);
       const logoW = logo.width * 2, logoH = logo.height * 2, textW = 984 - logoW - 104;
       g.fillStyle = "#1a1c17"; g.textBaseline = "middle"; g.font = '700 48px "Galmuri11"';
-      g.fillText(`${Site.pad(b.no)} ${Site.name(b)}`, 88, 1100, textW);
+      // the number goes over a name too long to stand beside it
+      const line = `${Site.pad(b.no)} ${Site.name(b)}`, long = g.measureText(line).width > textW;
+      g.fillText(long ? Site.name(b) : line, 88, long ? 1132 : 1100, textW);
       g.fillStyle = "rgba(26,28,23,.7)"; g.font = '36px "Galmuri11"';
-      g.fillText(`${D.tiers[b.rarity][Site.lang]} · ${realmName(realmId)}`, 88, 1176, textW);
+      if (long) g.fillText(Site.pad(b.no), 88, 1068, textW);
+      g.fillText(`${D.tiers[b.rarity][Site.lang]} · ${realmName(realmId)}`, 88, long ? 1204 : 1176, textW);
       g.drawImage(logo, 1032 - 36 - logoW, 1000 + (302 - logoH) / 2, logoW, logoH);
     });
   }

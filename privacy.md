@@ -3,7 +3,7 @@ title: "개인정보 처리방침 · Bird TCG Pack Simulator Privacy Policy"
 description: "카드깡 시뮬레이터가 다루는 정보와 그 쓰임. What Bird TCG Pack Simulator collects and why."
 lang: ko
 ---
-# 카드깡 시뮬레이터 개인정보 처리방침 / TCG Pack Simulator Privacy Policy / 神引きシミュレーター プライバシーポリシー
+# 카드깡 시뮬레이터 개인정보 처리방침 / TCG Pack Simulator Privacy Policy / 野鳥パックシミュレーター プライバシーポリシー
 
 ## 한국어
 
@@ -302,7 +302,7 @@ summer.riversound@gmail.com
 
 このポリシーは2027年1月10日0時（韓国時間）から適用します。それまでは、2026年11月29日に施行した以前のポリシー（<https://summerriversound.github.io/cardkkang/privacy-2026-11-29.html>）を適用します。
 
-**神引きシミュレーターにはアカウント登録がなく、開発者が運営するサーバーもありません。** ゲームの記録は利用者の端末と本人のバックアップ（iPhoneではiCloud、AndroidではGoogleアカウント）にだけ保存されます。ただし、リワード広告を表示するGoogleと、決済を処理するApple（iPhone）とGoogle（Android）は、以下のとおり情報を取り扱います。
+**野鳥パックシミュレーターにはアカウント登録がなく、開発者が運営するサーバーもありません。** ゲームの記録は利用者の端末と本人のバックアップ（iPhoneではiCloud、AndroidではGoogleアカウント）にだけ保存されます。ただし、リワード広告を表示するGoogleと、決済を処理するApple（iPhone）とGoogle（Android）は、以下のとおり情報を取り扱います。
 
 ### 概要
 
@@ -418,7 +418,7 @@ Androidでは同じ実績をGoogle Play ゲームに記録します。端末がG
 
 ### 子ども
 
-神引きシミュレーターは13歳未満の子どもを対象にしていません。13歳未満だとわかった場合は広告を表示せず、13歳未満の子どもの個人情報を知りながら収集することはありません。
+野鳥パックシミュレーターは13歳未満の子どもを対象にしていません。13歳未満だとわかった場合は広告を表示せず、13歳未満の子どもの個人情報を知りながら収集することはありません。
 
 ### 安全管理のための措置
 
@@ -426,7 +426,7 @@ Androidでは同じ実績をGoogle Play ゲームに記録します。端末がG
 
 ### 個人情報の取り扱いの責任者
 
-- 責任者: 神引きシミュレーターの開発者
+- 責任者: 野鳥パックシミュレーターの開発者
 - 連絡先: summer.riversound@gmail.com
 
 ### 変更
